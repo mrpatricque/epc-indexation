@@ -6,7 +6,7 @@
 
 ## 1. POTENTIAL GAINS
 
-**What can we recover? ~3–4% of the project value is already entitled — and we're only one year into a three-year project. Settled at final account.**
+**What can we recover? ~3–4% of the project value is already entitled — and we're only one year into a three-year project.**
 
 Based on actual index data from June 2025 through June 2026:
 
