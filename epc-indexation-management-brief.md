@@ -6,162 +6,165 @@
 
 ## 1. POTENTIAL GAINS
 
-**Wat kun je terugkrijgen? Tot ~3-4% van je maandelijkse voortgangsbetalingen, maandelijks uitbetaald.**
+**What can you recover? Up to ~3–4% of the project value, settled at final account.**
 
-Op basis van de werkelijke indexcijfers van juni 2025 tot juni 2026:
+Based on actual index data from June 2025 through June 2026:
 
-| Categorie | Indexstijging | Drempel | Wat je claimt | Status |
-|-----------|--------------|---------|---------------|--------|
-| **Metaal/Staal** (damwanden, constructiestaal) | **+8,2%** | 5% | **~3,2% over staalcomponenten** | Claimbaar ✅ |
-| **Algemene bouwindex** (totaal project) | **+6,4%** | 2,5% | **~3,9% over rest van het project** | Claimbaar ✅ |
-| **Arbeid** | +5,5% | valt onder algemeen | Inbegrepen in 3,9% | Via algemeen ✅ |
-| **Materieelhuur** (kranen, graafmachines, dredging) | +2,6% | 2,5% | ~0,1% — verwaarloosbaar | Minimaal |
-| **Beton & cement** | -0,9% | 5% | n.v.t. | Gedaald ❌ |
+| Category | Index movement | Threshold | Recoverable | Status |
+|----------|---------------|-----------|-------------|--------|
+| **Metal/Steel** (sheet piles, structural steel) | **+8.2%** | 5% | **~3.2% on steel components** | Recoverable ✅ |
+| **General Construction Index** (whole project) | **+6.4%** | 2.5% | **~3.9% on the remainder** | Recoverable ✅ |
+| **Labour** | +5.5% | via general index | Captured in the 3.9% | Via general ✅ |
+| **Equipment rental** (cranes, excavators, dredging) | +2.6% | 2.5% | ~0.1% — negligible | Minimal |
+| **Concrete & cement** | -0.9% | 5% | n/a | Declined ❌ |
 
-**Wat dit procentueel betekent:**
-- Over je staalcomponenten claim je **~3,2% extra** per declaratie
-- Over de rest van het project claim je **~3,9% extra** per declaratie
-- De gecombineerde impact varieert per maand afhankelijk van je werksamenstelling
+**What this means, in percentages:**
+- You recover **~3.2%** on steel components
+- You recover **~3.9%** on the remaining project scope
+- The combined impact depends on your works composition each month
 
-Dit is **geen claim** die je moet bevechten. Dit is een **administratief recht** onder het PCC-modelcontract. Je voegt een spreadsheet toe aan je maandelijkse voortgangsdeclaratie, en het wordt samen met je reguliere betaling uitbetaald.
-
----
-
-## 2. HOE HET WERKT — IN GEWONE MENSENTAAL
-
-Het Taiwanese Public Construction Commission (PCC) heeft een **automatisch prijsaanpassingsmechanisme** ingebouwd in alle standaard overheidscontracten. Je hoeft niet te onderhandelen of te procederen. Het is rekenkunde.
-
-**Het drietraps-systeem:**
-
-1. **Specifieke materialen (10% drempel)** — Staal, beton, asfalt genoemd in je contract. Stijgt de index boven 10%, krijg je het verschil.
-
-2. **Materiaalcategorieën (5% drempel)** — Bredere groepen zoals "Metaalproducten" of "Cement & Zand". Stijgt de groep boven 5%, krijg je het verschil.
-
-3. **Algemene bouwindex (2,5% drempel)** — De totale Construction Cost Index (CCI). Stijgt die boven 2,5%, krijg je het verschil — minus wat al onder stap 1 en 2 is uitgekeerd (geen dubbeltelling).
-
-**Het proces is maandelijks, niet aan het einde:**
-- Je voert werk uit in maand X
-- Rond de 5e van maand X+1 publiceert de overheid de index voor maand X
-- In je declaratie voor maand X+1 voeg je de indexatie-berekening voor maand X toe
-- De opdrachtgever controleert de rekensom en betaalt
-
-**Basisindex: welke maand telt?**
-Voor jouw project (openbare aanbesteding): de maand van **inschrijving**, niet de maand van gunning. Dus: **juni 2025**, niet september 2025. Het verschil is klein (~0,1%) maar het principe is belangrijk: je prijsstrategie was gebaseerd op marktomstandigheden van het moment dat je inschreef.
-
-→ [Details: Sectie 5 — Referenties en verificatie]
+This is not a claim you need to fight for. It is an **administrative right** built into the PCC model contract. You submit a spreadsheet — either monthly, or once at final account.
 
 ---
 
-## 3. DE DATA — WAT IS ER BEWEEGT?
+## 2. HOW IT WORKS — IN PLAIN ENGLISH
 
-Bron: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Basisjaar 2021 = 100.
+Taiwan's Public Construction Commission (PCC) has an **automatic price adjustment mechanism** embedded in all standard government contracts. No negotiation required. No disputes. It is arithmetic.
+
+**The three-tier system:**
+
+1. **Specific items (10% threshold)** — Steel rebar, concrete, asphalt explicitly listed in your contract. Index rises above 10%? You get the excess.
+
+2. **Material sub-categories (5% threshold)** — Broader groups such as "Metal Products" or "Cement & Sand". Group index rises above 5%? You get the excess.
+
+3. **General Construction Index (2.5% threshold)** — The overall Construction Cost Index (CCI). If it rises above 2.5%, you get the excess — minus amounts already paid under tiers 1 and 2 (no double-counting).
+
+**Timing — monthly or at final account:**
+
+While you can submit the adjustment alongside each monthly progress payment, there is no urgency. The mechanism also allows for a single, consolidated calculation at **final settlement** (完工結算). Both approaches are valid:
+
+- **Monthly**: attach the calculation for the prior month's work to your current application (the index is published around the 5th of the following month)
+- **Final account**: accumulate all index data and submit a single comprehensive adjustment as part of the close-out documentation
+
+The legal backstop is Article 127 of the Civil Code, which gives a **two-year statute of limitations** from project completion to claim contractor remuneration, including price adjustments.
+
+**Base index: which month counts?**
+For your project (open tender): the month of **bid opening**, not the month of award. That means **June 2025**, not September 2025. The difference is small (~0.1%) but the principle matters: your pricing strategy was based on market conditions at the moment you submitted your bid.
+
+→ [Details: Section 5 — References and verification]
+
+---
+
+## 3. THE DATA — WHAT HAS MOVED?
+
+Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base year 2021 = 100.
 
 | Index | Jun 2025 | Sep 2025 | Jun 2026 | Δ Jun→Jun | Δ Sep→Jun |
 |-------|----------|----------|----------|-----------|-----------|
-| Algemene Bouwindex | 111,97 | 112,09 | 119,16 | **+6,42%** | +6,31% |
-| Metaalproducten | 94,59 | 94,30 | 102,36 | **+8,21%** | +8,55% |
-| Cement & Producten | 124,71 | 123,98 | 123,55 | -0,93% | -0,35% |
-| Zand & Grind | 107,95 | 107,49 | 107,11 | -0,78% | -0,35% |
-| Arbeid | 114,86 | 115,45 | 121,20 | **+5,52%** | +4,98% |
-| Materieelhuur | 117,02 | 117,13 | 120,06 | +2,60% | +2,50% |
+| General Construction Index | 111.97 | 112.09 | 119.16 | **+6.42%** | +6.31% |
+| Metal Products | 94.59 | 94.30 | 102.36 | **+8.21%** | +8.55% |
+| Cement & Products | 124.71 | 123.98 | 123.55 | -0.93% | -0.35% |
+| Sand & Gravel | 107.95 | 107.49 | 107.11 | -0.78% | -0.35% |
+| Labour | 114.86 | 115.45 | 121.20 | **+5.52%** | +4.98% |
+| Equipment Rental | 117.02 | 117.13 | 120.06 | +2.60% | +2.50% |
 
-**Wat springt eruit:**
-- Metaal/staal is de grootste stijger met 8,2% — dit gaat direct naar je Tier 2-claim
-- Beton, cement, zand en grind zijn **gedaald** — hier valt niks te claimen
-- De algemene index stijgt fors door arbeid en energie — je Tier 3-claim is substantieel
-- Arbeid (+5,5%) en materieel (+2,6%) zitten verwerkt in de algemene index; die claim je niet apart maar via de 2,5% algemene drempel
+**What stands out:**
+- Metal/steel is the largest mover at 8.2% — this feeds directly into your Tier 2 recovery
+- Concrete, cement, sand and gravel have **declined** — nothing to recover here
+- The general index rose sharply, driven by labour and energy — your Tier 3 recovery is meaningful
+- Labour (+5.5%) and equipment (+2.6%) are captured inside the general index; you do not claim them separately
 
-→ [Details: Sectie 6 — Indexdata en berekeningen]
-
----
-
-## 4. WAT NU TE DOEN
-
-**Direct (juli 2026):**
-1. Check of in je contract de prijsaanpassingsclausule **niet is uitgevinkt** in de Special Conditions (sommige aanbestedende diensten zetten hier een vinkje — dan is het mechanisme uit)
-2. Bepaal de exacte basisindexmaand: was je tender een openbare of een onderhandse aanbesteding?
-3. Download de actuele CCI-data van data.gov.tw (dataset 8246, maandelijks bijgewerkt)
-
-**Maandelijks (vanaf nu):**
-1. Bij elke voortgangsdeclaratie: voeg een aparte spreadsheet toe met de indexatie-berekening voor de vorige maand
-2. Gebruik de officiële PCC-rekensheet (beschikbaar via pcc.gov.tw)
-3. Informeer de opdrachtgever schriftelijk dat indexatie voor maand X wordt meegenomen in de declaratie van maand X+1 (dit is standaardpraktijk vanwege de publicatievertraging van de index)
-
-**Let op — valkuilen:**
-- **Vertraging door jouw schuld**: als werk later wordt uitgevoerd dan gepland door een oorzaak die aan jou ligt, moet je de **laagste** index gebruiken van de geplande en de werkelijke maand. Je profiteert niet van inflatie die tijdens jouw vertraging ontstond.
-- **Niet uitstellen tot einde project**: wettelijk mag je alle indexatie bewaren tot de eindafrekening (je hebt 2 jaar na oplevering), maar de praktijk leert dat dit leidt tot enorme spreadsheets, audits, en ruzie. Maandelijks meesturen is veiliger en beter voor je cashflow.
+→ [Details: Section 6 — Index data and calculations]
 
 ---
 
-## 5. REFERENTIES EN VERIFICATIE
+## 4. WHAT TO DO
 
-**Wettelijke basis:**
-- Government Procurement Act Art 63(1) — verplicht gebruik PCC-modelcontracten voor overheidsopdrachten
-- PCC-modelcontract (工程採購契約範本 v.113.12.26) — bevat het drietraps-indexatiemechanisme als standaardclausule
-- Civil Code Art 127(7) — 2-jaar verjaringstermijn voor aannemersdeclaraties
+**Now (July 2026):**
+1. Verify that the price adjustment clause has **not been waived** in the Special Conditions of your contract (some procuring agencies check a box opting out — if so, the automatic mechanism is void and you must fall back on Article 227-2 of the Civil Code)
+2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month; negotiated = negotiation/award month)
+3. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
 
-**PCC-richtlijnen:**
-- Circular 1110100555 (22 dec 2022) — 4 wijzigingen waaronder prijsaanpassing op basis van index van de voormaand, en uniforme toepassing op alle contractposten
-- PCC-interpretaties 2025-2026 — voorschotten en tijdelijke werken worden NIET afgetrokken van de prijsaanpassingsberekening
-- PCC Letter 工程企字第1090100202號 (6 maart 2020) — COVID-specifiek: bevestigt dat niet-toerekenbare vertraging recht geeft op indexatie tegen de maand van daadwerkelijke uitvoering
+**Ongoing (until project completion):**
+1. Track the monthly CCI release (published around the 5th of each following month)
+2. Retain all index data and progress payment records
+3. Decide between monthly submission or a consolidated final-account approach — both are legally valid
 
-**Indexbron:**
-- DGBAS Construction Cost Index: https://data.gov.tw/en/datasets/8246 — maandelijks bijgewerkt, laatste update 5 juni 2026
-- Kolommen in de dataset: 總指數 (Algemene Index), 材料類 (Materialen), 金屬製品類 (Metaalproducten), 水泥及其製品類 (Cement & Producten), 砂石及級配類 (Zand & Grind), 勞務類 (Arbeid), 機具設備租金類 (Materieelhuur)
-
-**Toelichting bij het drietraps-systeem (uitgebreid):**
-
-De berekening is sequentieel om dubbeltelling te voorkomen:
-1. Eerst claim je Tier 1 (10%): alleen voor materialen die expliciet in je contract staan met een individuele index
-2. Dan Tier 2 (5%): voor subcategorieën — het bedrag dat je hier claimt wordt afgetrokken van de basis voor Tier 3
-3. Als laatste Tier 3 (2,5%): de algemene index, minus de bedragen die al onder Tier 1+2 zijn uitgekeerd
-
-Voor jouw project betekent dit praktisch: je claimt eerst ~3,2% over staal (Tier 2, 5% drempel), en daarna ~3,9% over de rest minus de staalcomponent (Tier 3). De officiële PCC-rekensheet doet deze wiskunde automatisch.
-
-→ Voor de volledige juridische context rond Article 227-2, EOT-claims, en geschillenbeslechting: zie **Taiwan PCC Turnkey Project Claims — Verified Synthesis Brief** (juni 2026, 20+ bronnen)
+**Watch out for:**
+- **Delay attributable to you**: if work is performed later than planned due to contractor-caused delay, you must use the **lower of the two** months' indices (planned vs. actual). You do not benefit from inflation that occurred because you were late.
+- **The waiver trap**: some agencies sneak a checkbox into the tender documents that disables price adjustment entirely. Industry groups like AmCham Taiwan lobby against this practice, but it remains common. Check your Special Conditions.
 
 ---
 
-## 6. INDEXDATA — VOLLEDIGE BEREKENINGEN
+## 5. REFERENCES AND VERIFICATION
 
-### Scenario B: Juni 2025 → Juni 2026 (basisindex = inschrijvingsmaand)
+**Legal foundation:**
+- Government Procurement Act Art 63(1) — mandates use of PCC model contracts for public procurement
+- PCC Model Contract for Engineering Procurement (工程採購契約範本 v.113.12.26) — includes the three-tier indexation mechanism as a standard clause
+- Civil Code Art 127(7) — two-year statute of limitations on contractor remuneration claims
 
-Dit is het **relevante scenario voor jouw project** (openbare aanbesteding = index van de inschrijvingsmaand).
+**PCC guidance:**
+- Circular 1110100555 (22 Dec 2022) — four amendments including: price adjustment based on the **previous month's** index; uniform application across all contract line items; advance payments not deducted from the adjustment calculation
+- PCC interpretations 2025–2026 — confirm that advances and temporary works are NOT deducted from price adjustment calculations
+- PCC Letter 工程企字第1090100202號 (6 Mar 2020) — COVID-specific: confirms that non-attributable delay entitles the contractor to indexation at the month of actual execution
 
-| Categorie | Jun 2025 | Jun 2026 | Δ (%) | Drempel | Claimbaar % |
-|-----------|----------|----------|-------|---------|-------------|
-| Algemene Bouwindex | 111,97 | 119,16 | +6,42% | 2,5% | **~3,9%** |
-| Metaalproducten | 94,59 | 102,36 | +8,21% | 5% | **~3,2%** |
-| Cement & Producten | 124,71 | 123,55 | -0,93% | 5% | 0% |
-| Zand & Grind | 107,95 | 107,11 | -0,78% | 5% | 0% |
-| Arbeid | 114,86 | 121,20 | +5,52% | (algemeen) | via algemeen |
-| Materieelhuur | 117,02 | 120,06 | +2,60% | 2,5% | ~0,1% |
+**Index source:**
+- DGBAS Construction Cost Index: https://data.gov.tw/en/datasets/8246 — updated monthly, last update 5 June 2026
+- Key columns in the dataset: 總指數 (General Index), 材料類 (Materials), 金屬製品類 (Metal Products), 水泥及其製品類 (Cement & Products), 砂石及級配類 (Sand & Gravel), 勞務類 (Labour), 機具設備租金類 (Equipment Rental)
 
-### Scenario A: September 2025 → Juni 2026 (ter referentie — alleen relevant bij onderhandse aanbesteding)
+**Three-tier calculation detail:**
 
-| Categorie | Sep 2025 | Jun 2026 | Δ (%) | Drempel | Claimbaar % |
-|-----------|----------|----------|-------|---------|-------------|
-| Algemene Bouwindex | 112,09 | 119,16 | +6,31% | 2,5% | ~3,8% |
-| Metaalproducten | 94,30 | 102,36 | +8,55% | 5% | ~3,5% |
-| Cement & Producten | 123,98 | 123,55 | -0,35% | 5% | 0% |
+The calculation is sequential, preventing double recovery:
+1. First, Tier 1 (10%): only for materials individually listed in your contract with their own index
+2. Then Tier 2 (5%): for sub-categories — amounts recovered here are deducted from the Tier 3 base
+3. Finally Tier 3 (2.5%): the general index, minus amounts already paid under Tiers 1 and 2
 
-**Opmerking bij de data:**
-Zeer specifieke sub-items zoals "jet grouting materiaal", "marine backhoe dredging" of "rock 20-50kg grading" hebben geen eigen index in de DGBAS-dataset. Ze vallen onder hun moedercategorie (respectievelijk Cement & Producten, Materieelhuur, en Zand & Grind). Voor een EPC op dit detailniveau is maatwerk op basis van facturen en subcontractor-prijzen nodig — de PCC-index is de backstop.
+For your project this means: recover ~3.2% on steel first (Tier 2, above 5% threshold), then recover ~3.9% on the remainder, excluding the steel portion (Tier 3). The official PCC calculation spreadsheet handles this arithmetic automatically.
 
----
-
-## 7. SAMENVATTING VOOR HET MANAGEMENT
-
-1. **Dit is geen juridisch gevecht.** Het PCC-indexatiemechanisme is een automatisch administratief recht onder het standaardcontract.
-
-2. **Het geld komt maandelijks binnen**, niet pas bij de eindafrekening. Je cashflow verbetert direct.
-
-3. **Staal en de algemene index zijn de winnaars**: +8,2% en +6,4% in het eerste jaar. Beton en zand zijn gedaald — niks te halen.
-
-4. **Check één ding vandaag**: staat er een vinkje in de Special Conditions dat de prijsaanpassingsclausule uitschakelt? Zo ja, dan moet je alsnog via Article 227-2 (Civil Code) — dat is een ander traject.
-
-5. **Verwachting vooruit**: de index stijgt nog steeds. Juli 2026 zal naar verwachting vergelijkbaar of hoger zijn dan juni. Blijf maandelijks declareren.
+→ For the full legal context around Article 227-2, EOT claims, and dispute resolution: see **Taiwan PCC Turnkey Project Claims — Verified Synthesis Brief** (June 2026, 20+ sources)
 
 ---
 
-*Bronnen: DGBAS Construction Cost Index (data.gov.tw/dataset/8246), PCC-modelcontract v.113.12.26, PCC Circular 1110100555, Government Procurement Act Art 63, gesprek met Google Gemini 13 juli 2026.*
+## 6. INDEX DATA — FULL CALCULATIONS
+
+### Scenario B: June 2025 → June 2026 (base index = bid opening month)
+
+This is the **relevant scenario for your project** (open tender → index at bid opening).
+
+| Category | Jun 2025 | Jun 2026 | Δ (%) | Threshold | Recoverable % |
+|----------|----------|----------|-------|-----------|---------------|
+| General Construction Index | 111.97 | 119.16 | +6.42% | 2.5% | **~3.9%** |
+| Metal Products | 94.59 | 102.36 | +8.21% | 5% | **~3.2%** |
+| Cement & Products | 124.71 | 123.55 | -0.93% | 5% | 0% |
+| Sand & Gravel | 107.95 | 107.11 | -0.78% | 5% | 0% |
+| Labour | 114.86 | 121.20 | +5.52% | (general) | via general |
+| Equipment Rental | 117.02 | 120.06 | +2.60% | 2.5% | ~0.1% |
+
+### Scenario A: September 2025 → June 2026 (reference only — applies to negotiated tenders)
+
+| Category | Sep 2025 | Jun 2026 | Δ (%) | Threshold | Recoverable % |
+|----------|----------|----------|-------|-----------|---------------|
+| General Construction Index | 112.09 | 119.16 | +6.31% | 2.5% | ~3.8% |
+| Metal Products | 94.30 | 102.36 | +8.55% | 5% | ~3.5% |
+| Cement & Products | 123.98 | 123.55 | -0.35% | 5% | 0% |
+
+**Data note:**
+Highly specific sub-items such as "jet grouting material", "marine backhoe dredging", or "rock 20–50 kg grading" do not have their own index in the DGBAS dataset. They fall under their parent categories (Cement & Products, Equipment Rental, and Sand & Gravel, respectively). For an EPC at this level of detail, tailored evidence based on supplier invoices and subcontractor pricing is needed — the PCC index is the backstop.
+
+---
+
+## 7. EXECUTIVE SUMMARY
+
+1. **This is not a legal fight.** The PCC indexation mechanism is an automatic administrative right built into the standard contract.
+
+2. **No monthly pressure.** You can submit adjustments alongside each progress payment, or accumulate everything for a single, clean calculation at final settlement. Both are valid.
+
+3. **Steel and the general index are the winners**: +8.2% and +6.4% in the first year. Concrete and sand declined — nothing to recover there.
+
+4. **Check one thing today**: did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone and you must pursue relief under Article 227-2 of the Civil Code — a different path entirely.
+
+5. **Looking ahead**: the index continues to rise. July 2026 is expected to be comparable to or higher than June. Data is published monthly — keep tracking.
+
+---
+
+*Sources: DGBAS Construction Cost Index (data.gov.tw/dataset/8246), PCC Model Contract v.113.12.26, PCC Circular 1110100555, Government Procurement Act Art 63, Gemini analysis 13 July 2026.*
