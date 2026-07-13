@@ -6,24 +6,26 @@
 
 ## 1. POTENTIAL GAINS
 
-**What can you recover? Up to ~3–4% of the project value, settled at final account.**
+**What can we recover? ~3–4% of the project value is already entitled — and we're only one year into a three-year project. Settled at final account.**
 
 Based on actual index data from June 2025 through June 2026:
 
 | Category | Index movement | Threshold | Recoverable | Status |
 |----------|---------------|-----------|-------------|--------|
-| **Metal/Steel** (sheet piles, structural steel) | **+8.2%** | 5% | **~3.2% on steel components** | Recoverable ✅ |
+| **Steel — Tier 1** (rebar, H-beam, sheet pile — specifically listed) | **+8.2%** | 10% | **0% (below threshold)** | Not yet ❌ |
+| **Steel — Tier 2** (other metal products, not specifically listed) | **+8.2%** | 5% | **~3.2% on applicable steel** | Recoverable ✅ |
 | **General Construction Index** (whole project) | **+6.4%** | 2.5% | **~3.9% on the remainder** | Recoverable ✅ |
 | **Labour** | +5.5% | via general index | Captured in the 3.9% | Via general ✅ |
 | **Equipment rental** (cranes, excavators, dredging) | +2.6% | 2.5% | ~0.1% — negligible | Minimal |
 | **Concrete & cement** | -0.9% | 5% | n/a | Declined ❌ |
 
 **What this means, in percentages:**
-- You recover **~3.2%** on steel components
-- You recover **~3.9%** on the remaining project scope
-- The combined impact depends on your works composition each month
+- **Tier 1 steel** (rebar, H-beam, sheet pile): **0%** — index is at +8.2%, still below the 10% threshold. If the index breaks 10% before project completion, the excess becomes recoverable.
+- **Tier 2 steel** (other metal products): **~3.2%** recoverable
+- **General index**: **~3.9%** on the remaining project scope (excluding steel portions)
+- The combined impact depends on the split between Tier 1 and Tier 2 steel in your works composition
 
-This is not a claim you need to fight for. It is an **administrative right** built into the PCC model contract. You submit a spreadsheet — either monthly, or once at final account.
+This is not a claim you need to fight for. It is an **administrative right** built into the PCC model contract. You submit a spreadsheet with your progress application — or accumulate the data and settle it at final account.
 
 ---
 
@@ -41,12 +43,12 @@ Taiwan's Public Construction Commission (PCC) has an **automatic price adjustmen
 
 **Timing — monthly or at final account:**
 
-While you can submit the adjustment alongside each monthly progress payment, there is no urgency. The mechanism also allows for a single, consolidated calculation at **final settlement** (完工結算). Both approaches are valid:
+While you can submit the adjustment alongside each monthly progress payment, there is no urgency to do so. The mechanism allows for a single, consolidated calculation at **final settlement** (完工結算). Both approaches are valid:
 
 - **Monthly**: attach the calculation for the prior month's work to your current application (the index is published around the 5th of the following month)
 - **Final account**: accumulate all index data and submit a single comprehensive adjustment as part of the close-out documentation
 
-The legal backstop is Article 127 of the Civil Code, which gives a **two-year statute of limitations** from project completion to claim contractor remuneration, including price adjustments.
+Many contractors prefer the final-settlement route — it avoids ongoing spreadsheet maintenance and keeps the focus on the physical works. The legal backstop is Article 127 of the Civil Code, which gives a **two-year statute of limitations** from project completion to claim contractor remuneration, including price adjustments.
 
 **Base index: which month counts?**
 For your project (open tender): the month of **bid opening**, not the month of award. That means **June 2025**, not September 2025. The difference is small (~0.1%) but the principle matters: your pricing strategy was based on market conditions at the moment you submitted your bid.
@@ -69,7 +71,7 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 | Equipment Rental | 117.02 | 117.13 | 120.06 | +2.60% | +2.50% |
 
 **What stands out:**
-- Metal/steel is the largest mover at 8.2% — this feeds directly into your Tier 2 recovery
+- Metal/steel at +8.2%: feeds into Tier 2 recovery for general metal products, but specifically listed items (rebar, H-beam, sheet pile) sit under Tier 1 with a 10% threshold — not yet triggered. Watch this closely; it's the closest to breaking through.
 - Concrete, cement, sand and gravel have **declined** — nothing to recover here
 - The general index rose sharply, driven by labour and energy — your Tier 3 recovery is meaningful
 - Labour (+5.5%) and equipment (+2.6%) are captured inside the general index; you do not claim them separately
@@ -83,7 +85,8 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 **Now (July 2026):**
 1. Verify that the price adjustment clause has **not been waived** in the Special Conditions of your contract (some procuring agencies check a box opting out — if so, the automatic mechanism is void and you must fall back on Article 227-2 of the Civil Code)
 2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month; negotiated = negotiation/award month)
-3. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
+3. **Map your steel scope**: identify which line items are specifically listed in the contract (Tier 1, 10% threshold) vs. general metal products (Tier 2, 5% threshold). The split determines how much of the steel spend is currently recoverable.
+4. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
 
 **Ongoing (until project completion):**
 1. Track the monthly CCI release (published around the 5th of each following month)
@@ -119,7 +122,11 @@ The calculation is sequential, preventing double recovery:
 2. Then Tier 2 (5%): for sub-categories — amounts recovered here are deducted from the Tier 3 base
 3. Finally Tier 3 (2.5%): the general index, minus amounts already paid under Tiers 1 and 2
 
-For your project this means: recover ~3.2% on steel first (Tier 2, above 5% threshold), then recover ~3.9% on the remainder, excluding the steel portion (Tier 3). The official PCC calculation spreadsheet handles this arithmetic automatically.
+For your project this means:
+- **Tier 1 steel** (rebar, H-beam, sheet pile — if specifically listed): +8.21% index movement against a 10% threshold = **0%** recoverable currently. The index must exceed 10% before anything is due. This is the one to watch.
+- **Tier 2 steel** (other metal products): ~3.2% on applicable steel components
+- **Tier 3** (general index): ~3.9% on the remainder, excluding steel portions already accounted for in Tier 1/2
+The official PCC calculation spreadsheet handles this arithmetic automatically.
 
 → For the full legal context around Article 227-2, EOT claims, and dispute resolution: see **Taiwan PCC Turnkey Project Claims — Verified Synthesis Brief** (June 2026, 20+ sources)
 
@@ -134,7 +141,8 @@ This is the **relevant scenario for your project** (open tender → index at bid
 | Category | Jun 2025 | Jun 2026 | Δ (%) | Threshold | Recoverable % |
 |----------|----------|----------|-------|-----------|---------------|
 | General Construction Index | 111.97 | 119.16 | +6.42% | 2.5% | **~3.9%** |
-| Metal Products | 94.59 | 102.36 | +8.21% | 5% | **~3.2%** |
+| **Steel — Tier 1** (rebar, H-beam, sheet pile) | 94.59 | 102.36 | +8.21% | 10% | **0% (below threshold)** |
+| **Steel — Tier 2** (other metal products) | 94.59 | 102.36 | +8.21% | 5% | **~3.2%** |
 | Cement & Products | 124.71 | 123.55 | -0.93% | 5% | 0% |
 | Sand & Gravel | 107.95 | 107.11 | -0.78% | 5% | 0% |
 | Labour | 114.86 | 121.20 | +5.52% | (general) | via general |
@@ -159,7 +167,7 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 
 2. **No monthly pressure.** You can submit adjustments alongside each progress payment, or accumulate everything for a single, clean calculation at final settlement. Both are valid.
 
-3. **Steel and the general index are the winners**: +8.2% and +6.4% in the first year. Concrete and sand declined — nothing to recover there.
+3. **Steel is split**: specifically listed items (rebar, H-beam, sheet pile) are Tier 1 with a 10% threshold — not yet triggered at +8.2%, but the closest to breaking through. Other metal products recover ~3.2% under Tier 2. The general index delivers ~3.9% on the remainder.
 
 4. **Check one thing today**: did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone and you must pursue relief under Article 227-2 of the Civil Code — a different path entirely.
 
