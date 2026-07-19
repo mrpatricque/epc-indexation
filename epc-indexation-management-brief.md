@@ -176,3 +176,103 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 ---
 
 *Sources: DGBAS Construction Cost Index (data.gov.tw/dataset/8246), PCC Model Contract v.113.12.26, PCC Circular 1110100555, Government Procurement Act Art 63, Gemini analysis 13 July 2026.*
+
+---
+
+## 8. AGENTIC AI — HOW BOSKALIS CAN AUTOMATE THIS END-TO-END
+
+The EPC indexation process is repetitive, data-driven, and multilingual — precisely the kind of workflow that agentic AI can own from ingestion to calculation. With a Microsoft Copilot Studio license (part of the Microsoft 365 ecosystem Boskalis already operates in), you can build an agent that turns this from a manual monthly chore into a conversational query.
+
+### 8.1 What you feed it — once
+
+The agent needs your project context, and all of it already lives inside Boskalis systems:
+
+| Document | Format | Source |
+|----------|--------|--------|
+| **Contract** (incl. Special Conditions, BOQ, line-item steel split) | PDF / Word | SharePoint project site |
+| **Project schedule / S-curve** | Excel / P6 export | SharePoint or Primavera |
+| **Monthly progress payment history** | Excel | Finance SharePoint |
+| **PCC model contract clauses** (three-tier mechanism) | PDF (Chinese & English) | Uploaded once to SharePoint |
+| **PCC circulars & interpretations** | PDF / URL (Chinese) | PCC website, scraped monthly |
+| **DGBAS Construction Cost Index** | XML/CSV | data.gov.tw API (auto-fetch) |
+
+All of this lands in a single SharePoint document library. Copilot Studio connects to it natively as a **knowledge source** — no migration, no restructuring.
+
+### 8.2 What runs continuously
+
+**The index feed.** A scheduled Power Automate flow (included with any M365 license) pulls the DGBAS CCI dataset from `data.gov.tw/dataset/8246` on the 6th of every month, parses the XML, and writes the updated values to a SharePoint list or Dataverse table. The agent reads this table as a live knowledge source. No manual downloads, no spreadsheets.
+
+**The legislation feed.** A second flow monitors the PCC website for new circulars or amendments. When a new document drops, it's ingested directly into SharePoint — in Chinese. **No translation required.** Copilot Studio's underlying model (GPT-4o via Azure OpenAI) reads Traditional Chinese natively, extracts the legal meaning, and cross-references it against your contract clauses.
+
+### 8.3 What you ask — monthly
+
+Open Microsoft Teams, type in the Copilot chat:
+
+> *"What's our recoverable indexation for June 2026? Break it down by Tier 1 steel, Tier 2 steel, and the general index."*
+
+The agent:
+1. Retrieves the latest CCI values from the SharePoint index table
+2. Pulls your contract's steel line-item split (Tier 1 vs Tier 2) from the BOQ in SharePoint
+3. Applies the three-tier PCC formula sequentially (Section 5 above)
+4. Cross-checks the base index month (bid opening, June 2025)
+5. Checks for delay: compares planned vs actual execution month for each line item from the S-curve
+6. Returns a table — exact same format as Section 6 above — with the recoverable amounts
+
+Other natural-language queries work just as well:
+
+> *"Has the steel index broken the 10% threshold yet?"*
+> *"What does the combined indexation look like if we settle everything at final account in October 2028?"*
+> *"Did the PCC issue any new circulars this month that affect price adjustment?"*
+> *"Show me the index trajectory since bid opening."*
+
+### 8.4 Architecture — under the hood
+
+```
+┌─────────────────────────────────────┐
+│         Microsoft Teams             │
+│   (Copilot Chat — agent endpoint)   │
+└──────────────┬──────────────────────┘
+               │
+┌──────────────▼──────────────────────┐
+│      Copilot Studio Agent           │
+│                                      │
+│  • System prompt: PCC indexation     │
+│    rules, three-tier formula,        │
+│    base index logic, delay rules     │
+│  • Knowledge sources:                │
+│    └─ SharePoint: contracts, BOQ,    │
+│       S-curves, progress payments    │
+│    └─ SharePoint: PCC circulars,     │
+│       legislation (Chinese)          │
+│    └─ Dataverse/SharePoint list:     │
+│       CCI monthly index table        │
+│  • Actions / Connectors:             │
+│    └─ Power Automate: trigger index  │
+│       refresh, query live data       │
+└─────────────────────────────────────┘
+```
+
+### 8.5 Licensing — what you need
+
+Boskalis already runs Microsoft 365. To build this agent, you need:
+
+| Component | What it costs | What it unlocks |
+|-----------|---------------|-----------------|
+| **Copilot Studio tenant license** | $200/month (base) | Build and publish custom agents |
+| **Copilot Studio message pack** | ~$0.01–0.03 per query (or included with M365 Copilot) | Consumption — queries are low-volume; a few per month |
+| **M365 Copilot license** (optional, per user) | Included in E7 ($99/user/mo) or standalone | Lets you use the agent directly in Teams/Copilot Chat without additional message costs |
+| **Power Automate** | Included in standard M365 E3/E5 | Scheduled flows for index scraping and legislation monitoring |
+
+Total incremental cost: **$200/month** for the tenant + message consumption (negligible at 3–5 queries/month). If the user already has an M365 Copilot license, message costs are zero.
+
+### 8.6 The real value
+
+The agent doesn't just save you 30 minutes a month on spreadsheet work. It eliminates three recurring failure modes:
+
+1. **Missed index releases.** The Power Automate flow fetches the data on schedule. If the API fails, the agent alerts you — you don't discover six months later that nobody downloaded the dataset.
+
+2. **Lost institutional knowledge.** When the project manager rotates off the project, the agent retains the full contract context, the legal framework, and every past calculation. It's the institutional memory that doesn't forget.
+
+3. **Chinese-language barrier.** PCC circulars are published in Traditional Chinese. The agent reads them natively, extracts the relevant clauses, and explains the impact in English or Dutch without waiting for a translation vendor.
+
+This is not science fiction. A Copilot Studio agent with SharePoint knowledge grounding, a scheduled data connector, and a well-written system prompt is a configuration task — not a development project. Estimated time to production: **2–3 days** for the initial agent, assuming the SharePoint document library is structured and the index feed is wired up.
