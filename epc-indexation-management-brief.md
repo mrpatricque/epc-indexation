@@ -115,59 +115,43 @@ The EPC project consists of two distinct scopes with different indexation treatm
 | **Civil — shaft** | Rebar work | Tier 1 if "steel rebar" listed | **Tier 1** | 10% | Rebar is the most commonly listed Tier 1 item. At +8.2% movement, still below the 10% threshold — 0% currently recoverable. Watch this monthly: it is the closest to breaking through. |
 | **Civil — shaft** | Shaft excavation | General CCI (總指數) | **Tier 3** | 2.5% | Excavation is general construction — no specific material category. Falls under the general index. |
 | **Civil — shaft** | Base slab (concrete) | Cement & Products (水泥及其製品類) | **Tier 2** | 5% | Cement index has **declined** (-0.93% Jun→Jun). Nothing recoverable unless the index reverses. |
-| **Civil — shaft** | General civil works | General CCI (總指數) | **Tier 3** | 2.5% | Miscellaneous civil work (pumping, site prep, temp works) — general index. |
+
 
 ### 4a.1a — Material vs. Installation: the split
 
-Every BOQ line item that includes both supply AND installation must be split into two indexation codes. The material follows the relevant material index (Tier 1 or Tier 2); the installation follows the general index (Tier 3). Applying the same index to the entire line is wrong — it overstates or understates recovery depending on which component dominates.
+BOQ items bundelen doorgaans materiaal én installatie in één eenheidsprijs. Voor indexatie moet dat uit elkaar. Materiaal volgt de materiaalindex (Tier 1 of 2), installatie volgt de general index (Tier 3). De hele lijn op één index gooien over- of onderschat de claim — beide fout.
 
-**Sheet pile installation — the textbook case**
+**Sheet pile installatie als voorbeeld**
 
-A BOQ line "sheet pile installation, supply and drive, VL-604, 25m" priced at €450/linear metre breaks down as:
+Een BOQ-regel "sheet pile VL-604 supply & drive, 25m" splitst in twee indexatieregels:
 
-| Component | Split | Index code | Tier | Threshold | Jun 25 → Jun 26 | Recoverable |
-|-----------|-------|------------|------|-----------|------------------|-------------|
-| Steel sheet pile (VL-604, 25m) — **material** | ±65% | Metal Products 金屬製品類 | Tier 1 or 2 | 10% or 5% | +8.21% | 3.2% (Tier 2) |
-| Installation (vibro-driving, crane, crew, fuel, ground prep) — **installation** | ±35% | General CCI 總指數 | Tier 3 | 2.5% | +6.42% | 3.9% |
+| Component | % van eenheidsprijs | Index | Tier | Drempel | Bew. Jun 25→26 | Rec. % |
+|-----------|-------------------|-------|------|---------|-----------------|--------|
+| Staal levering | ±65% | Metal Products | Tier 2 | 5% | +8.2% | 3.2% |
+| Installatie (trilblok, kraan, crew, brandstof) | ±35% | General CCI | Tier 3 | 2.5% | +6.4% | 3.9% |
 
-The split percentages come from the detailed price build-up — if your BOQ already has separate line items for "supply" and "install," use those. If not, split the lump-sum line based on the underlying cost estimate.
+De materiaal/installatie-verhouding komt uit de detailbegroting. Staat je BOQ al gesplitst in "supply" en "install" regels, dan gebruik je die.
 
-**Why this matters — a worked example**
+**Zelfde logica voor andere items**
 
-Per 100m of sheet pile at €450/m (€45,000 total):
+| BOQ item | Materiaal (index / tier) | Installatie (index / tier) | Ratio |
+|----------|--------------------------|---------------------------|-------|
+| Waler beam | Staal (Metal Products / Tier 2) | Montage + lassen (General CCI / Tier 3) | ~70/30 |
+| Base slab | Beton + wapening (Cement / Tier 2 + Tier 1) | Bekisting + storten (General CCI / Tier 3) | ~55/45 |
+| Wapening | Staal (Tier 1) | Knippen, vlechten, plaatsen (General CCI / Tier 3) | ~75/25 |
+| Shaft ontgraving | Geen materiaal — volledig installatie | General CCI / Tier 3 | 0/100 |
 
-| | Amount | Index Δ | Threshold | Recoverable % | Cash |
-|--|--------|---------|-----------|---------------|------|
-| Material (65%, Tier 2) | €29,250 | +8.21% | 5% | 3.21% | **€939** |
-| Installation (35%, Tier 3) | €15,750 | +6.42% | 2.5% | 3.92% | **€617** |
-| **Combined recovery** | | | | | **€1,556** |
-| | | | | | |
-| *Incorrect — whole line at Tier 2* | €45,000 | +8.21% | 5% | 3.21% | €1,445 |
-| *Incorrect — whole line at Tier 3* | €45,000 | +6.42% | 2.5% | 3.92% | €1,764 |
+**Waarom dit uitmaakt**
 
-Both "whole line" approaches are wrong. Tier 2 only understates recovery (you lose €111/m); Tier 3 only overstates it (you claim €208/m you are not entitled to). The split approach is the only contractually defensible method.
+Materiaal op Tier 2 toegepast op de hele lijn: de installatiecomponent wordt ten onrechte tegen 5% drempel gerekend — te laag. Hele lijn op Tier 3: installatiecorrect, maar het materiaaldeel mist de hogere materiaalindex. De split is de enige methode die standhoudt bij een audit.
 
-**Same logic applies elsewhere**
+**Implementatie — twee kolommen, niet één**
 
-| BOQ item | Material (code / tier) | Install (code / tier) | Ratio |
-|----------|----------------------|---------------------|-------|
-| **Waler beam installation** | Steel (Metal Products / Tier 1 or 2) | Mounting + welding (General CCI / Tier 3) | ~70/30 |
-| **Base slab** | Concrete + rebar (Cement / Tier 2 + Tier 1) | Formwork + pour + finish (General CCI / Tier 3) | ~55/45 |
-| **Rebar** | Steel rebar (Tier 1) | Cutting + tying + placing (General CCI / Tier 3) | ~75/25 |
-| **Shaft excavation** | No material — entire line is installation | General CCI / Tier 3 | 0/100 |
+- `PCC Material Index` — code voor het geleverde materiaal
+- `PCC Install Index` — code voor installatie (vrijwel altijd General CCI)
+- `Material %` / `Install %` — verhouding per eenheidsprijs
 
-**Practical implementation**
-
-Add TWO extra columns to your BOQ — not one:
-
-- `PCC Material Index` — the code for the supplied material
-- `PCC Install Index` — the code for the installation labour/plant
-- `Material %` — share of the unit price that is material
-- `Install %` — remainder
-
-The payment application then calculates two indexation amounts per line and sums them.
-
-This is not academic. If the client's consultant or a PwC auditor reviews your claim and finds you applied the steel index to the installation component of sheet piling, the entire claim becomes vulnerable — not just that one line. Splitting material from installation at source removes the audit risk.
+De payment application berekent dan twee indexatiebedragen per BOQ-regel en telt ze op.
 
 ### 4a.2 Mapping workflow
 
@@ -193,31 +177,29 @@ BOQ / Detailed Price List (spreadsheet)
 
 For each payment period, the application splits every BOQ line that has both material and installation into two rows:
 
-| BOQ ref | Description | Component | Qty | Unit price | **Mat %** | **Index code** | **Tier** | **Base** | **Curr.** | **Δ%** | **Thr.** | **Rec. %** | **€** |
-|---------|-------------|-----------|-----|------------|----------|----------------|------|------|------|-----|-----|------|-----|
-| S-001m | Sheet pile — steel supply | Material | 120 | €292.50 | 100% | Metal Products | T2 | 94.59 | 102.36 | +8.2% | 5% | 3.2% | €1,127 |
-| S-001i | Sheet pile — install | Install | 120 | €157.50 | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €740 |
-| S-002 | Shaft excavation | Install | 800 | €85 | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €2,652 |
-| O-001 | Offshore dredging | Install | 1 lot | €2.4M | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €93,600 |
+| BOQ ref | Description | Component | **Mat %** | **Index code** | **Tier** | **Base** | **Curr.** | **Δ%** | **Thr.** | **Rec. %** |
+|---------|-------------|-----------|----------|----------------|------|------|------|-----|-----|------|
+| S-001m | Sheet pile — steel supply | Material | 100% | Metal Products | T2 | 94.59 | 102.36 | +8.2% | 5% | 3.2% |
+| S-001i | Sheet pile — install | Install | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% |
+| S-002 | Shaft excavation | Install | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% |
+| O-001 | Offshore dredging | Install | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% |
 
-**Formula per line:**  `Qty × Unit Price × Mat%/100 × (Movement% − Threshold%)` where Movement% > Threshold%, else 0. For pure-install lines (Mat% = 0), the full unit price applies. Material and installation components of the same BOQ line are summed for the payment certificate.
+**Formula per line:**  `Amount × (Mat% × MaterialRecovery% + Install% × InstallRecovery%)` where each Recovery% = Movement% − Threshold% (positive only). For pure-install lines (Mat% = 0), the formula simplifies to `Amount × InstallRecovery%`.
 
 The Tier subtraction (Tier 2 amounts deducted from Tier 3 base) is handled in the summary aggregation, not per line. Each line claims against its own tier and threshold.
 
 ### 4a.4 Category summary (aggregated per payment period)
 
-| Tier | Scope | % of project | Recoverable % | € impact (illustrative) |
-|------|-------|-------------|---------------|------------------------|
-| **Tier 1** | Specifically listed steel (rebar, H-beam, sheet pile if named) | ~8–12% | **0%** (below 10% threshold) | €0 — watch monthly |
-| **Tier 2 — Metal** | Non-listed steel (waler beams, misc structural) | ~5–8% | **~3.2%** | Modest — steel scope is small outside Tier 1 |
-| **Tier 2 — Cement** | Base slab, concrete works | ~10–15% | **0%** (index declined) | €0 — index must reverse |
-| **Tier 3 — General CCI** | Offshore works + shaft excavation + general civil | **~65–75%** | **~3.9%** | **Largest absolute impact** — this is the bulk of the project |
+| Tier | Scope | % of project | Recoverable % |
+|------|-------|-------------|---------------|
+| **Tier 1** | Specifically listed steel (rebar, H-beam, sheet pile if named) | ~8–12% | **0%** (below 10% threshold) |
+| **Tier 2 — Metal** | Non-listed steel (waler beams, misc structural) | ~5–8% | **~3.2%** |
+| **Tier 2 — Cement** | Base slab, concrete works | ~10–15% | **0%** (index declined) |
+| **Tier 3 — General CCI** | Offshore works + shaft excavation + general civil | **~65–75%** | **~3.9%** |
 
 ### 4a.5 Key insight: offshore dominates Tier 3 recovery
 
-The offshore scope has no dedicated PCC category. This is actually **favourable** — it falls under the general index at a 2.5% threshold (not the higher 5% or 10% thresholds that apply to material sub-categories). At the current +6.4% general index movement, ~3.9% of the offshore spend is recoverable.
-
-Since offshore works likely represent the majority of the project value, Tier 3 delivers the largest absolute recovery even though the percentage sounds modest. A €100M project with ~70% offshore scope → ~€2.7M recoverable from Tier 3 alone.
+The offshore scope has no dedicated PCC category. This is actually **favourable** — it falls under the general index at a 2.5% threshold (not the higher 5% or 10% thresholds that apply to material sub-categories). At the current +6.4% general index movement, ~3.9% of the offshore spend is recoverable. Since offshore works represent the majority of the project value, Tier 3 delivers the largest absolute recovery even though the percentage sounds modest.
 
 ---
 
