@@ -312,7 +312,7 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 | 15 | Launching Shaft Base Slab | 030546110A | **Merge** into "Shaft Structural Concrete". Concrete + rebar: rebar → Tier 1 (10%); concrete → Cement & Products Tier 2 (5%); formwork/pour → General CCI Tier 3. Split depends on rebar density — typical ~25% rebar, ~30% concrete, ~45% install. | 金屬製品類 / 水泥類 / 總指數 | Tier 1 (rebar) / Tier 2 (conc) / Tier 3 (inst) | 10% / 5% / 2.5% | No |
 | 16 | Reaction Wall — Pipe Jacking | 030544120A | **Merge** into "Shaft Structural Concrete". Same treatment as #15. | same as #15 | same as #15 | same as #15 | No |
 | 17 | Mirror Frame — Working Shaft | 0512500008 | **Merge** into "Shaft Steel Structures & Accessories". Steel fabrication + install. Split ~70/30 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (5%) / **Tier 3** (2.5%) | No |
-| 18 | Monitoring Instruments | 0249500024 | **DSW or merge into shaft package.** Specialised geotechnical instrumentation. If items not in CPC index → excluded from indexation anyway → fixed price. If retained in main scope → Equipment Rental index if rented, otherwise General CCI. Recommend DSW — see §4c.2. | 機具設備租金類 or — | Equipment Rental or excluded | **Tier 3** — 2.5% or n/a | **Yes** (if specialised) |
+| 18 | Monitoring Instruments | 0249500024 | **Keep in main scope** — split approach: physical installation (inclinometers, piezometers) by general contractor; real-time datalogging and interpretation as a minor consultancy below DSW threshold. If forced into DSW by client rules: use NTD 10,000,000 threshold (high). | 機具設備租金類 or 總指數 | Equipment Rental or General CCI | **Tier 3** — 2.5% | **Avoid DSW** (see §4c.3) |
 | 19 | Temporary Earthwork Storage Fee | 0232340004 | **Merge** into "Shaft Earthworks & Protection" or site overhead. Logistics/handling — borderline direct cost. Safer to treat as site overhead (excluded) than to claim indexation on a fee. | — | (excluded — not direct construction) | — | No |
 | 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **DSW — fixed price, no indexation.** Microtunneling requires specialist subcontractor, proprietary equipment. Pipe material: prefabricated concrete (Cement & Products Tier 2 — but index declined -0.93% → 0% recoverable anyway). Jacking rig + bentonite + control room not in standard CPC index → excluded under Section 40.6. Present as single DSW lump sum. See §4c.2. | — | (DSW — fixed price) | — | **Yes** — DSW |
 | 21 | Soil Backfill & Grouting (incl. tunnel backfill) | 02341A0003 | **Merge** into "Shaft Earthworks & Protection" (earthwork portion) + "Grouting Works" (grout portion). Split if significant grout volume. | 總指數 / 水泥類 | General CCI + Cement & Products | **Tier 3** (2.5%) / **Tier 2** (5%) | No |
@@ -334,30 +334,34 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
 | **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% |
 | **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
-| **Microtunneling Works (DSW)** | #20 (pipe jacking), possibly #18 (monitoring) | ❌ DSW — fixed price | — | — | — |
+| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% |
+| **Microtunneling Works (DSW)** | #20 (pipe jacking) | ❌ DSW — fixed price | — | — | — |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
 
-**Eight indexable lines, two non-indexable lumps, one DSW package. No tax line.**
+**Nine indexable lines, two non-indexable lumps, one unavoidable DSW package. No tax line.**
 
 ### 4c.3 DSW strategy — thresholds and rationale
 
-**What qualifies as DSW in this scope:**
+**User directive: avoid DSW qualification where possible.** Above the DSW threshold, certified/specialised personnel must be contracted — an unnecessary cost and administrative burden for items the main contractor can execute. Only items that are *genuinely non-executable* by a general civil contractor should go DSW.
 
-| Candidate | Rationale | Recommended DSW threshold |
-|-----------|-----------|--------------------------|
-| **2.4mφ Pipe Jacking** (#20) | Microtunneling requires specialist contractor (Ishihara/Terratec/Herrenknecht-class equipment), proprietary bentonite lubrication system, laser-guided control room, experienced crew. Not executable by a general civil contractor. | **NTD 5,000,000** or 0.5% of contract value, whichever lower — microtunneling by nature crosses any reasonable threshold |
-| **Monitoring Instruments** (#18) | If the instrumentation package includes inclinometers, piezometers, settlement plates with real-time data logging → specialised geotechnical monitoring subconsultant. If basic (standpipe + survey peg) → keep in main scope. | **NTD 2,000,000** — lower threshold for instrumentation because it's a distinct trade |
-| **Sheet Pile Installation** (#12) | Only if marine-based (barge-mounted vibro-hammer). If land-based → standard piling, no DSW needed. | NTD 5,000,000 — but only if marine. Land-based: keep in main scope |
+**Revised DSW policy:**
 
-**Why DSW works in your favour here:**
+| Candidate | Can main contractor execute? | DSW? | Rationale |
+|-----------|------------------------------|------|-----------|
+| **2.4mφ Pipe Jacking** (#20) | ❌ No — requires microtunneling specialist (Ishihara/Terratec-class equipment, proprietary guidance system, experienced boring crew) | **Yes — unavoidable** | Not executable by general contractor regardless of threshold. Pipe jacking *is* the specialized trade. |
+| **Monitoring Instruments** (#18) | ⚠️ Borderline — inclinometers and piezometers can be installed by general contractor; real-time datalogging and interpretation is the specialist part | **Avoid DSW if possible** — split scope: installation in main works, interpretation as separate small consultancy | If forced into DSW by client's procurement rules: NTD 10,000,000 threshold (high) |
+| **Sheet Pile Installation** (#12) | ✅ Yes — land-based vibro-hammer, standard piling | **No** — keep in main scope | Standard piling technique. Confirmed land-based. |
+| **All shaft civil/structural** (#7-10, 13-17, 19, 21-22) | ✅ Yes — standard concrete, steel, earthwork | **No** — keep in main scope | These are bread-and-butter civil works |
 
-1. **No indexation headache.** Pipe jacking materials and equipment are not listed in the DGBAS Construction Price Index. Under Section 40.6, non-listed items are excluded from adjustment anyway. Making it DSW avoids a dispute about whether it *should* be indexable — it's fixed price by contract, full stop.
+**DSW thresholds — set HIGH to minimize DSW scope:**
 
-2. **Lower threshold = more DSW.** The user's preference for "laag genoeg drempelwaarde" for DSW means setting the DSW qualification threshold at NTD 2,000,000–5,000,000 rather than the more common NTD 10,000,000. This captures pipe jacking and potentially monitoring instruments that would otherwise sit awkwardly in the main scope without index protection.
+| Threshold | Applied to | Effect |
+|-----------|-----------|--------|
+| **NTD 20,000,000** per individual trade | Standard DSW qualification | Only the largest, most specialized packages breach this |
+| **NTD 10,000,000** for instrumentation/monitoring | Geotechnical monitoring | Keeps typical monitoring packages in main scope |
+| **None for microtunneling** | Pipe jacking is DSW by nature of work, not by value | Threshold irrelevant — the technique itself requires a specialist |
 
-3. **Client accepts DSW pricing separately.** DSW items are priced and approved through a separate submission — they don't go through the BOQ unit-rate negotiation. The subcontractor's real cost goes directly to the client with a transparent margin, rather than being buried in a composite BOQ rate that gets squeezed.
-
-4. **Simplifies the main BOQ.** Removing pipe jacking from the indexable scope means 8 lines instead of 10+ with complex material/installation splits on the MT works.
+**Result:** only one unavoidable DSW item — 2.4mφ pipe jacking. Monitoring instruments split: installation in main scope, data interpretation as a minor consultancy. All shaft works remain indexable under the main contract with the full 3-tier PCC system.
 
 ---
 
