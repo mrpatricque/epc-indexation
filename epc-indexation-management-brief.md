@@ -287,6 +287,80 @@ Designated Specialised Works items — particularly unique marine equipment, pro
 
 ---
 
+## 4c. TUNGHISIAO MT+SHAFT — SUBCONTRACTOR SCOPE MAPPING
+
+The following 24 work items were provided by the subcontractor for the Tunghsiao landfall shaft and 2.4m microtunneling scope. The table below maps each item to: (a) advice on how to present it in the Detailed Price List to the client, (b) the correct indexation reference, category, and threshold, and (c) whether Designated Specialised Work treatment applies.
+
+### 4c.1 Full item mapping
+
+| # | Work Item | PCC Code | **Advice for DPL to Client** | **Index Ref Code** | **Index Category** | **Threshold** | **DSW?** |
+|---|-----------|----------|------------------------------|-------------------|-------------------|--------------|----------|
+| 1 | Detailed Design Fee, Microtunneling | 0133000004A | **Merge** into "Preliminary Works — Lump Sum". Engineering fee → excluded from indexation (Section 40.7). | — | — | — | No |
+| 2 | Topographic Survey — Onshore | 0172521004 | **Merge** into "Preliminary Works — Lump Sum". Survey/investigation → excluded. | — | — | — | No |
+| 3 | Topographic Survey — Offshore | 0172600004 | **Merge** into "Preliminary Works — Lump Sum". Same as #2. | — | — | — | No |
+| 4 | Supplementary Geotechnical Investigation | 0221851004 | **Merge** into "Preliminary Works — Lump Sum". Investigation → excluded. | — | — | — | No |
+| 5 | Energy Conservation & Carbon Audit | 01330B1034 | **Merge** into "Environmental Compliance — Lump Sum". Audit/regulatory → excluded. | — | — | — | No |
+| 6 | Ecological Audit | 01330B1024 | **Merge** into "Environmental Compliance — Lump Sum". Same as #5. | — | — | — | No |
+| 7 | West Side Road Slope Protection | 0226060004 | **Merge** into "Shaft Earthworks & Protection". Direct construction, no material index — General CCI only. | 總指數 | General CCI | **Tier 3** — 2.5% | No |
+| 8 | Gravel Layer Removal | 0231630004 | **Merge** into "Shaft Earthworks & Protection". Earthwork — same treatment as #7. | 總指數 | General CCI | **Tier 3** — 2.5% | No |
+| 9 | Initial Ground Leveling | 0233100002 | **Merge** into "Shaft Earthworks & Protection". Earthwork — same as #7. | 總指數 | General CCI | **Tier 3** — 2.5% | No |
+| 10 | Structural Excavation 0–15m | 0231663003 | **Merge** into "Shaft Earthworks & Protection". Earthwork — same as #7. | 總指數 | General CCI | **Tier 3** — 2.5% | No |
+| 11 | Type IV Sheet Pile Procurement & Transport (L=18m) | 022554BJbC | **Keep separate** as "Sheet Pile Supply — Type IV, L=18m". This is the material component — must be split from installation for correct indexation. Advise: ~90% material value. | 金屬製品類 | Metal Products | **Tier 2** — 5% | No (standard piling) |
+| 12 | Sheet Pile Installation | 0225500004 | **Keep separate** as "Sheet Pile Installation (drive & extract)". Installation component — General CCI only. ~10% transport portion already in #11. | 總指數 | General CCI | **Tier 3** — 2.5% | No (standard piling) |
+| 13 | Support System — Working Shaft | 024632K014 | **Merge** into "Shaft Steel Structures & Accessories". Steel struts/walers: material → Metal Products Tier 2; assembly → General CCI Tier 3. Split ~60/40 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (mat, 5%) / **Tier 3** (inst, 2.5%) | No |
+| 14 | Ground Grouting Treatment | 0234100004 | **Merge** into "Grouting Works". Cement-based grout: material → Cement & Products Tier 2 (note: index declined, 0% recoverable). Install → General CCI Tier 3. Split ~40/60. | 水泥及其製品類 / 總指數 | Cement & Products + General CCI | **Tier 2** (mat, 5%) / **Tier 3** (inst, 2.5%) | No |
+| 15 | Launching Shaft Base Slab | 030546110A | **Merge** into "Shaft Structural Concrete". Concrete + rebar: rebar → Tier 1 (10%); concrete → Cement & Products Tier 2 (5%); formwork/pour → General CCI Tier 3. Split depends on rebar density — typical ~25% rebar, ~30% concrete, ~45% install. | 金屬製品類 / 水泥類 / 總指數 | Tier 1 (rebar) / Tier 2 (conc) / Tier 3 (inst) | 10% / 5% / 2.5% | No |
+| 16 | Reaction Wall — Pipe Jacking | 030544120A | **Merge** into "Shaft Structural Concrete". Same treatment as #15. | same as #15 | same as #15 | same as #15 | No |
+| 17 | Mirror Frame — Working Shaft | 0512500008 | **Merge** into "Shaft Steel Structures & Accessories". Steel fabrication + install. Split ~70/30 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (5%) / **Tier 3** (2.5%) | No |
+| 18 | Monitoring Instruments | 0249500024 | **DSW or merge into shaft package.** Specialised geotechnical instrumentation. If items not in CPC index → excluded from indexation anyway → fixed price. If retained in main scope → Equipment Rental index if rented, otherwise General CCI. Recommend DSW — see §4c.2. | 機具設備租金類 or — | Equipment Rental or excluded | **Tier 3** — 2.5% or n/a | **Yes** (if specialised) |
+| 19 | Temporary Earthwork Storage Fee | 0232340004 | **Merge** into "Shaft Earthworks & Protection" or site overhead. Logistics/handling — borderline direct cost. Safer to treat as site overhead (excluded) than to claim indexation on a fee. | — | (excluded — not direct construction) | — | No |
+| 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **DSW — fixed price, no indexation.** Microtunneling requires specialist subcontractor, proprietary equipment. Pipe material (concrete or steel) + jacking rig + bentonite + control room. Not in standard CPC index → excluded under Section 40.6 anyway. Present as single DSW lump sum. See §4c.2. | — | (DSW — fixed price) | — | **Yes** — DSW |
+| 21 | Soil Backfill & Grouting (incl. tunnel backfill) | 02341A0003 | **Merge** into "Shaft Earthworks & Protection" (earthwork portion) + "Grouting Works" (grout portion). Split if significant grout volume. | 總指數 / 水泥類 | General CCI + Cement & Products | **Tier 3** (2.5%) / **Tier 2** (5%) | No |
+| 22 | Tunnel End Grouting | 0331005204 | **Merge** into "Grouting Works". Same treatment as #14. | 水泥類 / 總指數 | same as #14 | same as #14 | No |
+| 23 | Cetacean Observation | 01572C0004 | **Merge** into "Environmental Compliance — Lump Sum". Environmental monitoring → excluded from indexation (Section 40.7). | — | — | — | No |
+| 24 | Business Tax (5%) | 01572C0004 | **Remove from DPL.** Tax is applied to the contract sum, not a BOQ line item. Including it as a line item creates double-counting risk. | — | — | — | No |
+
+### 4c.2 Simplified BOQ — recommended structure
+
+After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **8–10 DPL lines**:
+
+| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold |
+|----------|-------------------------------|------------|-------|------|-----------|
+| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — |
+| **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — |
+| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% |
+| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% |
+| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% |
+| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
+| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% |
+| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
+| **Microtunneling Works (DSW)** | #20 (pipe jacking), possibly #18 (monitoring) | ❌ DSW — fixed price | — | — | — |
+| *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
+
+**Eight indexable lines, two non-indexable lumps, one DSW package. No tax line.**
+
+### 4c.3 DSW strategy — thresholds and rationale
+
+**What qualifies as DSW in this scope:**
+
+| Candidate | Rationale | Recommended DSW threshold |
+|-----------|-----------|--------------------------|
+| **2.4mφ Pipe Jacking** (#20) | Microtunneling requires specialist contractor (Ishihara/Terratec/Herrenknecht-class equipment), proprietary bentonite lubrication system, laser-guided control room, experienced crew. Not executable by a general civil contractor. | **NTD 5,000,000** or 0.5% of contract value, whichever lower — microtunneling by nature crosses any reasonable threshold |
+| **Monitoring Instruments** (#18) | If the instrumentation package includes inclinometers, piezometers, settlement plates with real-time data logging → specialised geotechnical monitoring subconsultant. If basic (standpipe + survey peg) → keep in main scope. | **NTD 2,000,000** — lower threshold for instrumentation because it's a distinct trade |
+| **Sheet Pile Installation** (#12) | Only if marine-based (barge-mounted vibro-hammer). If land-based → standard piling, no DSW needed. | NTD 5,000,000 — but only if marine. Land-based: keep in main scope |
+
+**Why DSW works in your favour here:**
+
+1. **No indexation headache.** Pipe jacking materials and equipment are not listed in the DGBAS Construction Price Index. Under Section 40.6, non-listed items are excluded from adjustment anyway. Making it DSW avoids a dispute about whether it *should* be indexable — it's fixed price by contract, full stop.
+
+2. **Lower threshold = more DSW.** The user's preference for "laag genoeg drempelwaarde" for DSW means setting the DSW qualification threshold at NTD 2,000,000–5,000,000 rather than the more common NTD 10,000,000. This captures pipe jacking and potentially monitoring instruments that would otherwise sit awkwardly in the main scope without index protection.
+
+3. **Client accepts DSW pricing separately.** DSW items are priced and approved through a separate submission — they don't go through the BOQ unit-rate negotiation. The subcontractor's real cost goes directly to the client with a transparent margin, rather than being buried in a composite BOQ rate that gets squeezed.
+
+4. **Simplifies the main BOQ.** Removing pipe jacking from the indexable scope means 8 lines instead of 10+ with complex material/installation splits on the MT works.
+
+---
+
 ## 5. REFERENCES AND VERIFICATION
 
 **Legal foundation:**
