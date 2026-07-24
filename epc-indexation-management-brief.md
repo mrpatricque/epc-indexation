@@ -8,6 +8,8 @@
 
 **What can we recover? ~3–4% of the project value is already entitled — and we're only one year into a three-year project.**
 
+> ⚠️ **Contract limitation**: Section 40.7 restricts indexation to **direct construction costs only** (directe bouwkosten). Engineering fees, management fees, insurance, profit, and taxes are excluded. All percentages below apply to the direct-cost portion of the BOQ, not the full unit price. See [Section 4b — Contract Clauses](#4b-contract-clauses--what-the-agreement-actually-says) for the full exclusion list.
+
 Based on actual index data from June 2025 through June 2026:
 
 | Category | Index movement | Threshold | Recoverable | Status |
@@ -84,9 +86,10 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 
 **Now (July 2026):**
 1. Verify that the price adjustment clause has **not been waived** in the Special Conditions of your contract (some procuring agencies check a box opting out — if so, the automatic mechanism is void and you must fall back on Article 227-2 of the Civil Code)
-2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month; negotiated = negotiation/award month)
-3. **Map your steel scope and all BOQ items to PCC cost types**: use the mapping in Section 4a to categorise every line item (Tier 1, Tier 2, or Tier 3) and determine what's currently recoverable. The offshore scope falls under Tier 3 General CCI — no special category needed.
-4. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
+2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month, June 2025 — confirmed by Contract Section 40.7)
+3. **Map your steel scope and all BOQ items to PCC cost types**: use the mapping in Section 4a — but exclude all non-direct-cost items per [Section 4b](#4b-contract-clauses--what-the-agreement-actually-says) (engineering, management, profit, insurance, taxes). Only direct construction costs are adjustable.
+4. **Identify items excluded from the Construction Price Index**: DSW, proprietary equipment, specialised marine works — confirm they appear in the DGBAS index. If not, they are non-adjustable per Contract Section 40.6.
+5. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
 
 **Ongoing (until project completion):**
 1. Track the monthly CCI release (published around the 5th of each following month)
@@ -203,6 +206,87 @@ The offshore scope has no dedicated PCC category. This is actually **favourable*
 
 ---
 
+## 4b. CONTRACT CLAUSES — WHAT THE AGREEMENT ACTUALLY SAYS
+
+The following clauses are extracted from the project contract, Section 40. They govern every aspect of the indexation entitlement and impose specific limitations beyond the general PCC mechanism.
+
+### Clause 40.6 — Price Adjustment Method and Order
+
+The contract confirms the standard PCC three-tier hierarchy, applied sequentially:
+
+| Tier | Scope | Threshold | Index source |
+|------|-------|-----------|--------------|
+| **(i) Individual items** | Ready-mixed concrete, steel rebar, steel plate, section steel, asphalt | **10%** | Individual item index |
+| **(ii) Subcategory items** | Categories listed in the Construction Price Index | **5%** | Subcategory index |
+| **(iii) Overall index** | Remaining scope | **2.5%** | General CCI |
+
+**Key operational points:**
+
+- Items **not listed** in the Construction Price Index cannot be adjusted. This means: if a specific material, piece of equipment, or work category does not appear in the DGBAS index dataset, it is **excluded entirely** from price adjustment — no fallback, no negotiation.
+- When the index base period changes, quantities executed after the new base use the new index. Previously adjusted amounts are **not recalculated retroactively**.
+- The adjustment is calculated **monthly**, applying the relevant month's index.
+
+### Clause 40.7 — Adjustable vs. Non-Adjustable Costs
+
+**This is the single most important clause for your payment application strategy.**
+
+Indexation applies **only to direct construction costs** of the current verified period. The following cost items are **excluded** from any price adjustment:
+
+| Excluded item | Practical impact |
+|---------------|-----------------|
+| Engineering fees | Design, engineering, and technical services — not adjustable |
+| Quality management fees | QA/QC costs — not adjustable |
+| Construction pollution control fees | Environmental mitigation — not adjustable |
+| Occupational safety and health fees | HSE costs — not adjustable |
+| Environmental protection fees | Green measures — not adjustable |
+| Insurance premiums | All-risk, third-party liability — not adjustable |
+| Management fees and profit | Overhead and margin — not adjustable |
+| Taxes | VAT, withholding tax — not adjustable |
+| Regulation fees, planning fees, land rents, survey fees | Miscellaneous — not adjustable |
+
+**What this means for your BOQ mapping:**
+
+A typical BOQ unit rate bundles direct cost + overhead + profit + risk. Only the **direct cost component** is adjustable. If your BOQ line item rate is structured as:
+
+> Direct cost (70%) + site overhead (12%) + head office overhead (5%) + profit (8%) + risk (5%) = 100%
+
+…then only the 70% direct-cost portion is subject to indexation. The 3.9% Tier 3 recovery applies to that 70%, not to the full unit rate. The effective recovery on the full rate is ~2.7%, not 3.9%.
+
+### Clause 40.7 — Contractor Obligations
+
+- The contractor must provide **supporting data and documents** for all price index adjustments. This means: retain all BOQ build-ups, subcontractor invoices, material purchase orders, and cost breakdowns.
+- For **contractor-caused delay**: the adjustment uses the **lower** of the planned month's index or the actual execution month's index. You do not benefit from inflation during your own delay.
+- If the accumulated adjustment payment exceeds **NTD 100,000**, the company must publish a public announcement.
+
+### Clause 40.7 — Calculation Method
+
+The contract references two official PCC templates:
+
+1. **"Calculation Example of Price Adjustment Subsidy Principles"** (PCC, July 1, 2008) — for rising indices
+2. **"Calculation Example of Price Index Threshold Adjustment Principles for Price Declines"** (PCC, April 7, 2009) — for falling indices
+
+Both are available on the PCC website: *Global Information Network > Government Procurement > Construction Price Index Adjustment*. These templates define the exact arithmetic — the contract does not invent its own formula.
+
+### Base Period
+
+Confirmed: the base period index is the **month of bid submission** (open tender). For your project: **June 2025**.
+
+### How This Changes the Strategy
+
+| Before (generic PCC) | After (contract Section 40) |
+|----------------------|---------------------------|
+| Indexation on full BOQ unit rate | Indexation on **direct construction costs only** |
+| All items assumed adjustable | Items **not in CPC index** are excluded — DSW and specialised equipment at risk |
+| Generic three-tier | Confirmed three-tier with specific item names (concrete, rebar, steel plate, section steel, asphalt) |
+| Monthly or final account | Monthly calculation, **lower-of** rule for delay |
+| General obligations | Specific obligation to provide supporting documentation |
+
+### DSW Implications
+
+Designated Specialised Works items — particularly unique marine equipment, proprietary systems, and specialised installation — must be checked against the DGBAS Construction Price Index. If a DSW item is **not listed** in the index, it is excluded from adjustment under Clause 40.6 regardless of its tier mapping. This reinforces the case for a **pure DSW fixed-price approach**: if the item cannot be indexed anyway, locking in a fixed price eliminates the client's incentive to dispute categorisation later.
+
+---
+
 ## 5. REFERENCES AND VERIFICATION
 
 **Legal foundation:**
@@ -267,15 +351,17 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 
 ## 7. EXECUTIVE SUMMARY
 
-1. **This is not a legal fight.** The PCC indexation mechanism is an automatic administrative right built into the standard contract.
+1. **This is not a legal fight.** The PCC indexation mechanism is an automatic administrative right built into the standard contract and confirmed by Contract Section 40, Clauses 40.6–40.8.
 
-2. **No monthly pressure.** You can submit adjustments alongside each progress payment, or accumulate everything for a single, clean calculation at final settlement. Both are valid.
+2. **No monthly pressure.** You can submit adjustments alongside each progress payment, or accumulate everything for a single, clean calculation at final settlement. Both are valid. However, monthly calculation is the contractually prescribed method (Section 40.6).
 
-3. **Steel is split**: specifically listed items (rebar, H-beam, sheet pile) are Tier 1 with a 10% threshold — not yet triggered at +8.2%, but the closest to breaking through. Other metal products recover ~3.2% under Tier 2. The general index delivers ~3.9% on the remainder.
+3. **Steel is split**: specifically listed items (rebar, H-beam, sheet pile, section steel, steel plate) are Tier 1 with a 10% threshold per Section 40.6(i) — not yet triggered at +8.2%, but the closest to breaking through. Other metal products recover ~3.2% under Tier 2. The general index delivers ~3.9% on the remainder.
 
-4. **Check one thing today**: did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone and you must pursue relief under Article 227-2 of the Civil Code — a different path entirely.
+4. **Only direct construction costs count.** Per Section 40.7, engineering fees, management, profit, insurance, and taxes are excluded from indexation. Apply the percentages to the direct-cost portion of each BOQ line — not the full unit price. See Section 4b for the full exemption list.
 
-5. **Looking ahead**: the index continues to rise. July 2026 is expected to be comparable to or higher than June. Data is published monthly — keep tracking.
+5. **Check two things today**: (a) did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone. (b) are your DSW/specialised equipment items listed in the DGBAS Construction Price Index? Items not listed are excluded from adjustment entirely under Section 40.6 — fix-price them now.
+
+6. **Looking ahead**: the index continues to rise. July 2026 is expected to be comparable to or higher than June. Data is published monthly — keep tracking.
 
 ---
 
