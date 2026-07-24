@@ -88,7 +88,7 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 1. Verify that the price adjustment clause has **not been waived** in the Special Conditions of your contract (some procuring agencies check a box opting out — if so, the automatic mechanism is void and you must fall back on Article 227-2 of the Civil Code)
 2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month, June 2025 — confirmed by Contract Section 40.7)
 3. **Map your steel scope and all BOQ items to PCC cost types**: use the mapping in Section 4a — but exclude all non-direct-cost items per [Section 4b](#4b-contract-clauses--what-the-agreement-actually-says) (engineering, management, profit, insurance, taxes). Only direct construction costs are adjustable.
-4. **Identify items excluded from the Construction Price Index**: DSW, proprietary equipment, specialised marine works — confirm they appear in the DGBAS index. If not, they are non-adjustable per Contract Section 40.6.
+4. **Identify items excluded from the Construction Price Index**: proprietary equipment, specialised techniques not in DGBAS dataset — confirm whether they appear in the index. If not, they are non-adjustable per Contract Section 40.6. This is an indexation question — separate from DSW.
 5. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
 
 **Ongoing (until project completion):**
@@ -281,9 +281,9 @@ Confirmed: the base period index is the **month of bid submission** (open tender
 | Monthly or final account | Monthly calculation, **lower-of** rule for delay |
 | General obligations | Specific obligation to provide supporting documentation |
 
-### DSW Implications
+### DSW — a separate concern
 
-Designated Specialised Works items — particularly unique marine equipment, proprietary systems, and specialised installation — must be checked against the DGBAS Construction Price Index. If a DSW item is **not listed** in the index, it is excluded from adjustment under Clause 40.6 regardless of its tier mapping. This reinforces the case for a **pure DSW fixed-price approach**: if the item cannot be indexed anyway, locking in a fixed price eliminates the client's incentive to dispute categorisation later.
+Designated Specialised Work is a **personnel qualification issue**, not an indexation issue. If an item qualifies as DSW, the contractor must hire certified/specialised personnel to execute it — an additional cost and administrative burden. DSW qualification has no bearing on whether the item is indexable or not. Those are two independent analyses: (1) is the item in the DGBAS CPC index? → indexable; (2) does the item require certified personnel? → DSW. The goal is to keep DSW scope minimal.
 
 ---
 
@@ -312,9 +312,9 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 | 15 | Launching Shaft Base Slab | 030546110A | **Merge** into "Shaft Structural Concrete". Concrete + rebar: rebar → Tier 1 (10%); concrete → Cement & Products Tier 2 (5%); formwork/pour → General CCI Tier 3. Split depends on rebar density — typical ~25% rebar, ~30% concrete, ~45% install. | 金屬製品類 / 水泥類 / 總指數 | Tier 1 (rebar) / Tier 2 (conc) / Tier 3 (inst) | 10% / 5% / 2.5% | No |
 | 16 | Reaction Wall — Pipe Jacking | 030544120A | **Merge** into "Shaft Structural Concrete". Same treatment as #15. | same as #15 | same as #15 | same as #15 | No |
 | 17 | Mirror Frame — Working Shaft | 0512500008 | **Merge** into "Shaft Steel Structures & Accessories". Steel fabrication + install. Split ~70/30 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (5%) / **Tier 3** (2.5%) | No |
-| 18 | Monitoring Instruments | 0249500024 | **Keep in main scope** — split approach: physical installation (inclinometers, piezometers) by general contractor; real-time datalogging and interpretation as a minor consultancy below DSW threshold. If forced into DSW by client rules: use NTD 10,000,000 threshold (high). | 機具設備租金類 or 總指數 | Equipment Rental or General CCI | **Tier 3** — 2.5% | **Avoid DSW** (see §4c.3) |
+| 18 | Monitoring Instruments | 0249500024 | **Indexation: probably Tier 3.** Physical instruments (inclinometers, piezometers) may qualify under Equipment Rental index (機具設備租金類, Tier 3, 2.5%) if rental-based; otherwise General CCI. Confirm with subconsultant how items appear in their cost build-up. **DSW: avoid.** Split approach — general contractor installs instruments, specialist does datalogging/interpretation as minor consultancy. If DSW unavoidable: push for NTD 10M+ threshold. | 機具設備租金類 or 總指數 | Equipment Rental or General CCI | **Tier 3** — 2.5% | **Avoid DSW** (see §4c.3) |
 | 19 | Temporary Earthwork Storage Fee | 0232340004 | **Merge** into "Shaft Earthworks & Protection" or site overhead. Logistics/handling — borderline direct cost. Safer to treat as site overhead (excluded) than to claim indexation on a fee. | — | (excluded — not direct construction) | — | No |
-| 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **DSW — fixed price, no indexation.** Microtunneling requires specialist subcontractor, proprietary equipment. Pipe material: prefabricated concrete (Cement & Products Tier 2 — but index declined -0.93% → 0% recoverable anyway). Jacking rig + bentonite + control room not in standard CPC index → excluded under Section 40.6. Present as single DSW lump sum. See §4c.2. | — | (DSW — fixed price) | — | **Yes** — DSW |
+| 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **Indexation: excluded.** Pipe jacking rig, bentonite system, and control room not listed in CPC index → no adjustment per Section 40.6. Pipe material (prefab concrete) is in the index (Cement & Products Tier 2, 5%) but index is at -0.93% → 0% recoverable regardless. **DSW: unavoidable.** Requires certified microtunneling crew (Ishihara/Terratec-class equipment, proprietary guidance). Not executable by general contractor. DSW by nature of technique, not by value — threshold irrelevant. | — | — | — | **Yes** — unavoidable DSW (certified personnel) |
 | 21 | Soil Backfill & Grouting (incl. tunnel backfill) | 02341A0003 | **Merge** into "Shaft Earthworks & Protection" (earthwork portion) + "Grouting Works" (grout portion). Split if significant grout volume. | 總指數 / 水泥類 | General CCI + Cement & Products | **Tier 3** (2.5%) / **Tier 2** (5%) | No |
 | 22 | Tunnel End Grouting | 0331005204 | **Merge** into "Grouting Works". Same treatment as #14. | 水泥類 / 總指數 | same as #14 | same as #14 | No |
 | 23 | Cetacean Observation | 01572C0004 | **Merge** into "Environmental Compliance — Lump Sum". Environmental monitoring → excluded from indexation (Section 40.7). | — | — | — | No |
@@ -335,10 +335,10 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% |
 | **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
 | **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% |
-| **Microtunneling Works (DSW)** | #20 (pipe jacking) | ❌ DSW — fixed price | — | — | — |
+| **Microtunneling Works** | #20 (pipe jacking) | ❌ No — not in CPC index (Sec 40.6) | — | — | — |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
 
-**Nine indexable lines, two non-indexable lumps, one unavoidable DSW package. No tax line.**
+**Nine indexable lines, two non-indexable lumps, one DSW scope (pipe jacking). No tax line. DSW = certified personnel required — independent of indexability.**
 
 ### 4c.3 DSW strategy — thresholds and rationale
 
@@ -437,7 +437,7 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 
 4. **Only direct construction costs count.** Per Section 40.7, engineering fees, management, profit, insurance, and taxes are excluded from indexation. Apply the percentages to the direct-cost portion of each BOQ line — not the full unit price. See Section 4b for the full exemption list.
 
-5. **Check two things today**: (a) did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone. (b) are your DSW/specialised equipment items listed in the DGBAS Construction Price Index? Items not listed are excluded from adjustment entirely under Section 40.6 — fix-price them now.
+5. **Check two things today**: (a) did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone. (b) are items containing proprietary equipment or specialised techniques listed in the DGBAS CPC index? Items not listed are non-adjustable under Section 40.6. (c) Separately: identify which items require certified/specialised personnel — these are DSW regardless of indexability. Keep DSW scope minimal.
 
 6. **Looking ahead**: the index continues to rise. July 2026 is expected to be comparable to or higher than June. Data is published monthly — keep tracking.
 
