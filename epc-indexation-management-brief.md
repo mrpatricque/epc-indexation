@@ -117,19 +117,73 @@ The EPC project consists of two distinct scopes with different indexation treatm
 | **Civil — shaft** | Base slab (concrete) | Cement & Products (水泥及其製品類) | **Tier 2** | 5% | Cement index has **declined** (-0.93% Jun→Jun). Nothing recoverable unless the index reverses. |
 | **Civil — shaft** | General civil works | General CCI (總指數) | **Tier 3** | 2.5% | Miscellaneous civil work (pumping, site prep, temp works) — general index. |
 
+### 4a.1a — Material vs. Installation: the split
+
+Every BOQ line item that includes both supply AND installation must be split into two indexation codes. The material follows the relevant material index (Tier 1 or Tier 2); the installation follows the general index (Tier 3). Applying the same index to the entire line is wrong — it overstates or understates recovery depending on which component dominates.
+
+**Sheet pile installation — the textbook case**
+
+A BOQ line "sheet pile installation, supply and drive, VL-604, 25m" priced at €450/linear metre breaks down as:
+
+| Component | Split | Index code | Tier | Threshold | Jun 25 → Jun 26 | Recoverable |
+|-----------|-------|------------|------|-----------|------------------|-------------|
+| Steel sheet pile (VL-604, 25m) — **material** | ±65% | Metal Products 金屬製品類 | Tier 1 or 2 | 10% or 5% | +8.21% | 3.2% (Tier 2) |
+| Installation (vibro-driving, crane, crew, fuel, ground prep) — **installation** | ±35% | General CCI 總指數 | Tier 3 | 2.5% | +6.42% | 3.9% |
+
+The split percentages come from the detailed price build-up — if your BOQ already has separate line items for "supply" and "install," use those. If not, split the lump-sum line based on the underlying cost estimate.
+
+**Why this matters — a worked example**
+
+Per 100m of sheet pile at €450/m (€45,000 total):
+
+| | Amount | Index Δ | Threshold | Recoverable % | Cash |
+|--|--------|---------|-----------|---------------|------|
+| Material (65%, Tier 2) | €29,250 | +8.21% | 5% | 3.21% | **€939** |
+| Installation (35%, Tier 3) | €15,750 | +6.42% | 2.5% | 3.92% | **€617** |
+| **Combined recovery** | | | | | **€1,556** |
+| | | | | | |
+| *Incorrect — whole line at Tier 2* | €45,000 | +8.21% | 5% | 3.21% | €1,445 |
+| *Incorrect — whole line at Tier 3* | €45,000 | +6.42% | 2.5% | 3.92% | €1,764 |
+
+Both "whole line" approaches are wrong. Tier 2 only understates recovery (you lose €111/m); Tier 3 only overstates it (you claim €208/m you are not entitled to). The split approach is the only contractually defensible method.
+
+**Same logic applies elsewhere**
+
+| BOQ item | Material (code / tier) | Install (code / tier) | Ratio |
+|----------|----------------------|---------------------|-------|
+| **Waler beam installation** | Steel (Metal Products / Tier 1 or 2) | Mounting + welding (General CCI / Tier 3) | ~70/30 |
+| **Base slab** | Concrete + rebar (Cement / Tier 2 + Tier 1) | Formwork + pour + finish (General CCI / Tier 3) | ~55/45 |
+| **Rebar** | Steel rebar (Tier 1) | Cutting + tying + placing (General CCI / Tier 3) | ~75/25 |
+| **Shaft excavation** | No material — entire line is installation | General CCI / Tier 3 | 0/100 |
+
+**Practical implementation**
+
+Add TWO extra columns to your BOQ — not one:
+
+- `PCC Material Index` — the code for the supplied material
+- `PCC Install Index` — the code for the installation labour/plant
+- `Material %` — share of the unit price that is material
+- `Install %` — remainder
+
+The payment application then calculates two indexation amounts per line and sums them.
+
+This is not academic. If the client's consultant or a PwC auditor reviews your claim and finds you applied the steel index to the installation component of sheet piling, the entire claim becomes vulnerable — not just that one line. Splitting material from installation at source removes the audit risk.
+
 ### 4a.2 Mapping workflow
 
 ```
 BOQ / Detailed Price List (spreadsheet)
   │
-  ├─ Add column: "PCC Cost Type" per line item
-  │     Values: General CCI, Metal Products, Cement & Products, Sand & Gravel, Equipment Rental
-  │
-  ├─ Add column: "Tier"
+  ├─ Add column: "Material %" — share of unit price that is material supply
+  ├─ Add column: "Install %" — share that is labour/plant/installation
+  ├─ Add column: "PCC Material Index" per line item
+  │     Values: General CCI, Metal Products, Cement & Products, Sand & Gravel
+  ├─ Add column: "PCC Install Index" per line item
+  │     Almost always General CCI — the installation component has no material index
+  ├─ Add column: "Tier" per component (material and install may differ)
   │     Tier 1 — only if the item name matches the contract's specifically listed materials
   │     Tier 2 — material sub-category (Metal Products, Cement, Sand/Gravel)
-  │     Tier 3 — General CCI (offshore, excavation, general works)
-  │
+  │     Tier 3 — installation, offshore, excavation, general works
   ├─ Add column: "Base Index" (June 2025 value for each cost type)
   │
   └─ → Feeds into monthly payment application (Section 4a.3)
@@ -137,15 +191,16 @@ BOQ / Detailed Price List (spreadsheet)
 
 ### 4a.3 Monthly payment application format
 
-For each payment period, the application adds four columns per BOQ line:
+For each payment period, the application splits every BOQ line that has both material and installation into two rows:
 
-| BOQ ref | Description | Qty this period | Unit price | **Cost type** | **Tier** | **Base index** | **Curr. index** | **Δ%** | **Threshold** | **Recoverable %** | **Indexation €** |
-|---------|-------------|-----------------|------------|--------------|------|----------------|----------------|-----|-----------|------------------|-----------------|
-| S-001 | Sheet pile install | 120 m | €450 | Metal Products | T2 | 94.59 | 102.36 | +8.2% | 5% | 3.2% | €1,728 |
-| S-002 | Shaft excavation | 800 m³ | €85 | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €2,652 |
-| O-001 | Offshore dredging | 1 lot | €2.4M | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €93,600 |
+| BOQ ref | Description | Component | Qty | Unit price | **Mat %** | **Index code** | **Tier** | **Base** | **Curr.** | **Δ%** | **Thr.** | **Rec. %** | **€** |
+|---------|-------------|-----------|-----|------------|----------|----------------|------|------|------|-----|-----|------|-----|
+| S-001m | Sheet pile — steel supply | Material | 120 | €292.50 | 100% | Metal Products | T2 | 94.59 | 102.36 | +8.2% | 5% | 3.2% | €1,127 |
+| S-001i | Sheet pile — install | Install | 120 | €157.50 | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €740 |
+| S-002 | Shaft excavation | Install | 800 | €85 | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €2,652 |
+| O-001 | Offshore dredging | Install | 1 lot | €2.4M | 0% | General CCI | T3 | 111.97 | 119.16 | +6.4% | 2.5% | 3.9% | €93,600 |
 
-**Formula per line:**  `Qty × Unit Price × (Movement% − Threshold%)` where Movement% > Threshold%, else 0.
+**Formula per line:**  `Qty × Unit Price × Mat%/100 × (Movement% − Threshold%)` where Movement% > Threshold%, else 0. For pure-install lines (Mat% = 0), the full unit price applies. Material and installation components of the same BOQ line are summed for the payment certificate.
 
 The Tier subtraction (Tier 2 amounts deducted from Tier 3 base) is handled in the summary aggregation, not per line. Each line claims against its own tier and threshold.
 
