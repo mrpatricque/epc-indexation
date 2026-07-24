@@ -14,16 +14,16 @@ Based on actual index data from June 2025 through June 2026:
 
 | Category | Index movement | Threshold | Recoverable | Status |
 |----------|---------------|-----------|-------------|--------|
-| **Steel — Tier 1** (rebar, H-beam, sheet pile — specifically listed) | **+8.2%** | 10% | **0% (below threshold)** | Not yet ❌ |
-| **Steel — Tier 2** (other metal products, not specifically listed) | **+8.2%** | 5% | **~3.2% on applicable steel** | Recoverable ✅ |
+| **Steel — Tier 1** (rebar, steel plate, section steel incl. H-beam, ready-mix concrete — specifically listed per Section 40.6(i)) | **+8.2%** | 10% | **0% (below threshold)** | Not yet ❌ |
+| **Steel — Tier 2** (sheet pile, misc. metal products — not specifically listed) | **+8.2%** | 5% | **~3.2% on sheet pile steel** | Recoverable ✅ |
 | **General Construction Index** (whole project) | **+6.4%** | 2.5% | **~3.9% on the remainder** | Recoverable ✅ |
 | **Labour** | +5.5% | via general index | Captured in the 3.9% | Via general ✅ |
 | **Equipment rental** (cranes, excavators, dredging) | +2.6% | 2.5% | ~0.1% — negligible | Minimal |
 | **Concrete & cement** | -0.9% | 5% | n/a | Declined ❌ |
 
 **What this means, in percentages:**
-- **Tier 1 steel** (rebar, H-beam, sheet pile): **0%** — index is at +8.2%, still below the 10% threshold. If the index breaks 10% before project completion, the excess becomes recoverable.
-- **Tier 2 steel** (other metal products): **~3.2%** recoverable
+- **Tier 1 steel** (rebar, steel plate, section steel incl. H-beam: specifically listed in Section 40.6(i)): **0%** — index is at +8.2%, still below the 10% threshold. If the index breaks 10% before project completion, the excess becomes recoverable.
+- **Tier 2 steel** (sheet pile — not specifically listed): **~3.2%** recoverable
 - **General index**: **~3.9%** on the remaining project scope (excluding steel portions)
 - The combined impact depends on the split between Tier 1 and Tier 2 steel in your works composition
 
@@ -55,7 +55,7 @@ Many contractors prefer the final-settlement route — it avoids ongoing spreads
 **Base index: which month counts?**
 For your project (open tender): the month of **bid opening**, not the month of award. That means **June 2025**, not September 2025. The difference is small (~0.1%) but the principle matters: your pricing strategy was based on market conditions at the moment you submitted your bid.
 
-→ [Details: Section 5 — References and verification]
+→ [Details: Section 4b — Base Period + contract verification]
 
 ---
 
@@ -73,7 +73,7 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 | Equipment Rental | 117.02 | 117.13 | 120.06 | +2.60% | +2.50% |
 
 **What stands out:**
-- Metal/steel at +8.2%: feeds into Tier 2 recovery for general metal products, but specifically listed items (rebar, H-beam, sheet pile) sit under Tier 1 with a 10% threshold — not yet triggered. Watch this closely; it's the closest to breaking through.
+- Metal/steel at +8.2%: feeds into Tier 2 recovery for general metal products (sheet pile, misc.), but specifically listed items (rebar, section steel, steel plate) sit under Tier 1 with a 10% threshold — not yet triggered. Watch this closely; it's the closest to breaking through.
 - Concrete, cement, sand and gravel have **declined** — nothing to recover here
 - The general index rose sharply, driven by labour and energy — your Tier 3 recovery is meaningful
 - Labour (+5.5%) and equipment (+2.6%) are captured inside the general index; you do not claim them separately
@@ -113,8 +113,8 @@ The EPC project consists of two distinct scopes with different indexation treatm
 | Scope | Sub-component | PCC cost type | Tier | Threshold | Notes |
 |-------|--------------|---------------|------|-----------|-------|
 | **Offshore / marine** | All offshore works | General CCI (總指數) | **Tier 3** | 2.5% | No specific PCC category exists for offshore/dredging/marine construction. The entire offshore scope falls under the General Construction Index. |
-| **Civil — shaft** | Sheet pile installation | Metal Products (金屬製品類) / Tier 1 if specifically listed | **Tier 1 or 2** | 10% or 5% | If "sheet pile" is explicitly named in the contract indexation clause → Tier 1 (10%, not yet triggered at +8.2%). If not → Tier 2 (5%, ~3.2% recoverable). |
-| **Civil — shaft** | Waler beam installation | Metal Products (金屬製品類) / Tier 1 if specifically listed | **Tier 1 or 2** | 10% or 5% | Same as sheet pile. Waler beams are structural steel — check whether "H-beam" or "structural steel" is listed in the contract. |
+| **Civil — shaft** | Sheet pile installation | Metal Products (金屬製品類) | **Tier 2** | 5% | Sheet pile falls under Metal Products subcategory. Not listed in Section 40.6(i) Tier 1 items (which names rebar, steel plate, section steel). ~3.2% recoverable. |
+| **Civil — shaft** | Waler beam installation | Metal Products (金屬製品類) — Section 40.6(i): section steel (型鋼) is Tier 1 | **Tier 1** | 10% | H-beam walers = section steel (型鋼), which IS listed in Section 40.6(i). → Tier 1. 0% recoverable (below 10%). If client classifies walers as misc. structural → Tier 2 (5%, ~3.2%). |
 | **Civil — shaft** | Rebar work | Tier 1 if "steel rebar" listed | **Tier 1** | 10% | Rebar is the most commonly listed Tier 1 item. At +8.2% movement, still below the 10% threshold — 0% currently recoverable. Watch this monthly: it is the closest to breaking through. |
 | **Civil — shaft** | Shaft excavation | General CCI (總指數) | **Tier 3** | 2.5% | Excavation is general construction — no specific material category. Falls under the general index. |
 | **Civil — shaft** | Base slab (concrete) | Cement & Products (水泥及其製品類) | **Tier 2** | 5% | Cement index has **declined** (-0.93% Jun→Jun). Nothing recoverable unless the index reverses. |
@@ -139,7 +139,7 @@ The material/installation ratio comes from the detailed cost build-up. If your B
 
 | BOQ item | Material (index / tier) | Installation (index / tier) | Ratio |
 |----------|--------------------------|-----------------------------|-------|
-| Waler beam | Steel (Metal Products / Tier 2) | Assembly + welding (General CCI / Tier 3) | ~70/30 |
+| Waler beam | Steel — section steel (Tier 1 / 10%) | Assembly + welding (General CCI / Tier 3) | ~70/30 |
 | Base slab | Concrete + rebar (Cement / Tier 2 + Tier 1) | Formwork + pouring (General CCI / Tier 3) | ~55/45 |
 | Rebar | Steel rebar (Tier 1) | Cutting, tying, placing (General CCI / Tier 3) | ~75/25 |
 | Shaft excavation | No material — fully installation | General CCI / Tier 3 | 0/100 |
@@ -195,8 +195,8 @@ The Tier subtraction (Tier 2 amounts deducted from Tier 3 base) is handled in th
 
 | Tier | Scope | % of project | Recoverable % |
 |------|-------|-------------|---------------|
-| **Tier 1** | Specifically listed steel (rebar, H-beam, sheet pile if named) | ~8–12% | **0%** (below 10% threshold) |
-| **Tier 2 — Metal** | Non-listed steel (waler beams, misc structural) | ~5–8% | **~3.2%** |
+| **Tier 1** | Specifically listed per Section 40.6(i): rebar, steel plate, section steel (incl. H-beam), ready-mix concrete, asphalt | ~5–8% | **0%** (below 10% threshold) |
+| **Tier 2 — Metal** | Sheet pile, misc. metal products not in Section 40.6(i) list | ~3–6% | **~3.2%** |
 | **Tier 2 — Cement** | Base slab, concrete works | ~10–15% | **0%** (index declined) |
 | **Tier 3 — General CCI** | Offshore works + shaft excavation + general civil | **~65–75%** | **~3.9%** |
 
@@ -307,7 +307,7 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 | 10 | Structural Excavation 0–15m | 0231663003 | **Merge** into "Shaft Earthworks & Protection". Earthwork — same as #7. | 總指數 | General CCI | **Tier 3** — 2.5% | No |
 | 11 | Type IV Sheet Pile Procurement & Transport (L=18m) | 022554BJbC | **Keep separate** as "Sheet Pile Supply — Type IV, L=18m". This is the material component — must be split from installation for correct indexation. Advise: ~90% material value. | 金屬製品類 | Metal Products | **Tier 2** — 5% | No (standard piling) |
 | 12 | Sheet Pile Installation | 0225500004 | **Keep separate** as "Sheet Pile Installation (drive & extract)". Installation component — General CCI only. ~10% transport portion already in #11. | 總指數 | General CCI | **Tier 3** — 2.5% | No (standard piling) |
-| 13 | Support System — Working Shaft | 024632K014 | **Merge** into "Shaft Steel Structures & Accessories". Steel struts/walers: material → Metal Products Tier 2; assembly → General CCI Tier 3. Split ~60/40 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (mat, 5%) / **Tier 3** (inst, 2.5%) | No |
+| 13 | Support System — Working Shaft | 024632K014 | **Merge** into "Shaft Steel Structures & Accessories". Steel struts/walers (section steel = Tier 1 per 40.6(i)): material 10% threshold, 0% currently. Other steel (braces, misc): Tier 2. Assembly → General CCI Tier 3. Split ~60/40 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (mat, 5%) / **Tier 3** (inst, 2.5%) | No |
 | 14 | Ground Grouting Treatment | 0234100004 | **Merge** into "Grouting Works". Cement-based grout: material → Cement & Products Tier 2 (note: index declined, 0% recoverable). Install → General CCI Tier 3. Split ~40/60. | 水泥及其製品類 / 總指數 | Cement & Products + General CCI | **Tier 2** (mat, 5%) / **Tier 3** (inst, 2.5%) | No |
 | 15 | Launching Shaft Base Slab | 030546110A | **Merge** into "Shaft Structural Concrete". Concrete + rebar: rebar → Tier 1 (10%); concrete → Cement & Products Tier 2 (5%); formwork/pour → General CCI Tier 3. Split depends on rebar density — typical ~25% rebar, ~30% concrete, ~45% install. | 金屬製品類 / 水泥類 / 總指數 | Tier 1 (rebar) / Tier 2 (conc) / Tier 3 (inst) | 10% / 5% / 2.5% | No |
 | 16 | Reaction Wall — Pipe Jacking | 030544120A | **Merge** into "Shaft Structural Concrete". Same treatment as #15. | same as #15 | same as #15 | same as #15 | No |
@@ -333,7 +333,7 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% |
 | **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
 | **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% |
-| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
+| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% |
 | **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% |
 | **Microtunneling Works** | #20 (pipe jacking) | ❌ No — not in CPC index (Sec 40.6) | — | — | — |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
@@ -383,14 +383,11 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 
 **Three-tier calculation detail:**
 
-The calculation is sequential, preventing double recovery:
-1. First, Tier 1 (10%): only for materials individually listed in your contract with their own index
-2. Then Tier 2 (5%): for sub-categories — amounts recovered here are deducted from the Tier 3 base
-3. Finally Tier 3 (2.5%): the general index, minus amounts already paid under Tiers 1 and 2
+The three-tier calculation is sequential (see Section 2 for the plain-English overview):
 
 For your project this means:
-- **Tier 1 steel** (rebar, H-beam, sheet pile — if specifically listed): +8.21% index movement against a 10% threshold = **0%** recoverable currently. The index must exceed 10% before anything is due. This is the one to watch.
-- **Tier 2 steel** (other metal products): ~3.2% on applicable steel components
+- **Tier 1 steel** (rebar, steel plate, section steel incl. H-beam per Section 40.6(i)): +8.21% index movement against a 10% threshold = **0%** recoverable currently. The index must exceed 10% before anything is due. This is the one to watch.
+- **Tier 2 steel** (sheet pile, misc. metal products not in 40.6(i)): ~3.2% on the material portion
 - **Tier 3** (general index): ~3.9% on the remainder, excluding steel portions already accounted for in Tier 1/2
 The official PCC calculation spreadsheet handles this arithmetic automatically.
 
@@ -407,8 +404,8 @@ This is the **relevant scenario for your project** (open tender → index at bid
 | Category | Jun 2025 | Jun 2026 | Δ (%) | Threshold | Recoverable % |
 |----------|----------|----------|-------|-----------|---------------|
 | General Construction Index | 111.97 | 119.16 | +6.42% | 2.5% | **~3.9%** |
-| **Steel — Tier 1** (rebar, H-beam, sheet pile) | 94.59 | 102.36 | +8.21% | 10% | **0% (below threshold)** |
-| **Steel — Tier 2** (other metal products) | 94.59 | 102.36 | +8.21% | 5% | **~3.2%** |
+| **Steel — Tier 1** (rebar, steel plate, section steel incl. H-beam per Section 40.6(i)) | 94.59 | 102.36 | +8.21% | 10% | **0% (below threshold)** |
+| **Steel — Tier 2** (sheet pile, misc. metal products not in 40.6(i)) | 94.59 | 102.36 | +8.21% | 5% | **~3.2%** |
 | Cement & Products | 124.71 | 123.55 | -0.93% | 5% | 0% |
 | Sand & Gravel | 107.95 | 107.11 | -0.78% | 5% | 0% |
 | Labour | 114.86 | 121.20 | +5.52% | (general) | via general |
@@ -429,11 +426,11 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 
 ## 7. EXECUTIVE SUMMARY
 
-1. **This is not a legal fight.** The PCC indexation mechanism is an automatic administrative right built into the standard contract and confirmed by Contract Section 40, Clauses 40.6–40.8.
+1. **This is not a legal fight.** The PCC indexation mechanism is an automatic administrative right built into the standard contract and confirmed by Contract Section 40, Clauses 40.6–40.7.
 
 2. **No monthly pressure.** You can submit adjustments alongside each progress payment, or accumulate everything for a single, clean calculation at final settlement. Both are valid. However, monthly calculation is the contractually prescribed method (Section 40.6).
 
-3. **Steel is split**: specifically listed items (rebar, H-beam, sheet pile, section steel, steel plate) are Tier 1 with a 10% threshold per Section 40.6(i) — not yet triggered at +8.2%, but the closest to breaking through. Other metal products recover ~3.2% under Tier 2. The general index delivers ~3.9% on the remainder.
+3. **Steel is split**: Tier 1 items (rebar, steel plate, section steel incl. H-beam — per contract Section 40.6(i)) have a 10% threshold — not yet triggered at +8.2%. Tier 2 metal (sheet pile, misc. metal products) recovers ~3.2%. Ready-mix concrete is Tier 1 per the contract but the cement index has declined — 0% regardless. The general index delivers ~3.9% on the remainder.
 
 4. **Only direct construction costs count.** Per Section 40.7, engineering fees, management, profit, insurance, and taxes are excluded from indexation. Apply the percentages to the direct-cost portion of each BOQ line — not the full unit price. See Section 4b for the full exemption list.
 
