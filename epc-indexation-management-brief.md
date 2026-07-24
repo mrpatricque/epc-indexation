@@ -119,39 +119,39 @@ The EPC project consists of two distinct scopes with different indexation treatm
 
 ### 4a.1a — Material vs. Installation: the split
 
-BOQ items bundelen doorgaans materiaal én installatie in één eenheidsprijs. Voor indexatie moet dat uit elkaar. Materiaal volgt de materiaalindex (Tier 1 of 2), installatie volgt de general index (Tier 3). De hele lijn op één index gooien over- of onderschat de claim — beide fout.
+BOQ line items typically bundle material supply and installation into a single unit rate. For indexation they must be separated. Material follows the material index (Tier 1 or Tier 2); installation follows the general index (Tier 3). Applying one index to the entire line over- or understates the claim — both wrong.
 
-**Sheet pile installatie als voorbeeld**
+**Sheet pile installation as an example**
 
-Een BOQ-regel "sheet pile VL-604 supply & drive, 25m" splitst in twee indexatieregels:
+A BOQ line "sheet pile VL-604 supply & drive, 25m" splits into two indexation rules:
 
-| Component | % van eenheidsprijs | Index | Tier | Drempel | Bew. Jun 25→26 | Rec. % |
-|-----------|-------------------|-------|------|---------|-----------------|--------|
-| Staal levering | ±65% | Metal Products | Tier 2 | 5% | +8.2% | 3.2% |
-| Installatie (trilblok, kraan, crew, brandstof) | ±35% | General CCI | Tier 3 | 2.5% | +6.4% | 3.9% |
+| Component | % of unit rate | Index | Tier | Threshold | Δ Jun 25→26 | Rec. % |
+|-----------|---------------|-------|------|-----------|--------------|--------|
+| Steel supply | ±65% | Metal Products | Tier 2 | 5% | +8.2% | 3.2% |
+| Installation (vibro-hammer, crane, crew, fuel) | ±35% | General CCI | Tier 3 | 2.5% | +6.4% | 3.9% |
 
-De materiaal/installatie-verhouding komt uit de detailbegroting. Staat je BOQ al gesplitst in "supply" en "install" regels, dan gebruik je die.
+The material/installation ratio comes from the detailed cost build-up. If your BOQ already has separate "supply" and "install" lines, use those directly.
 
-**Zelfde logica voor andere items**
+**Same logic for other items**
 
-| BOQ item | Materiaal (index / tier) | Installatie (index / tier) | Ratio |
-|----------|--------------------------|---------------------------|-------|
-| Waler beam | Staal (Metal Products / Tier 2) | Montage + lassen (General CCI / Tier 3) | ~70/30 |
-| Base slab | Beton + wapening (Cement / Tier 2 + Tier 1) | Bekisting + storten (General CCI / Tier 3) | ~55/45 |
-| Wapening | Staal (Tier 1) | Knippen, vlechten, plaatsen (General CCI / Tier 3) | ~75/25 |
-| Shaft ontgraving | Geen materiaal — volledig installatie | General CCI / Tier 3 | 0/100 |
+| BOQ item | Material (index / tier) | Installation (index / tier) | Ratio |
+|----------|--------------------------|-----------------------------|-------|
+| Waler beam | Steel (Metal Products / Tier 2) | Assembly + welding (General CCI / Tier 3) | ~70/30 |
+| Base slab | Concrete + rebar (Cement / Tier 2 + Tier 1) | Formwork + pouring (General CCI / Tier 3) | ~55/45 |
+| Rebar | Steel rebar (Tier 1) | Cutting, tying, placing (General CCI / Tier 3) | ~75/25 |
+| Shaft excavation | No material — fully installation | General CCI / Tier 3 | 0/100 |
 
-**Waarom dit uitmaakt**
+**Why this matters**
 
-Materiaal op Tier 2 toegepast op de hele lijn: de installatiecomponent wordt ten onrechte tegen 5% drempel gerekend — te laag. Hele lijn op Tier 3: installatiecorrect, maar het materiaaldeel mist de hogere materiaalindex. De split is de enige methode die standhoudt bij een audit.
+Material at Tier 2 applied to the full line: the installation component is wrongly subjected to the 5% threshold — understated. Entire line at Tier 3: installation is correct, but the material component misses its higher material index. The split is the only defensible method under audit.
 
-**Implementatie — twee kolommen, niet één**
+**Implementation — two columns, not one**
 
-- `PCC Material Index` — code voor het geleverde materiaal
-- `PCC Install Index` — code voor installatie (vrijwel altijd General CCI)
-- `Material %` / `Install %` — verhouding per eenheidsprijs
+- `PCC Material Index` — code for the supplied material
+- `PCC Install Index` — code for installation (almost always General CCI)
+- `Material %` / `Install %` — split proportion per unit rate
 
-De payment application berekent dan twee indexatiebedragen per BOQ-regel en telt ze op.
+The payment application then calculates two indexation results per BOQ line and sums them.
 
 ### 4a.2 Mapping workflow
 
