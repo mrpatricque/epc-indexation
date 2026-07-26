@@ -320,21 +320,27 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 ### 4c.2 Simplified BOQ — recommended structure
 
-After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **5 indexable lines** — one per applicable tier — plus 2 excluded lump sums:
+After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **12 DPL lines** — supply and installation split per construction item, each with its own index tier:
 
 | DPL Line | Contents (merged from items #) | Index | Tier | Threshold |
 |----------|-------------------------------|-------|------|-----------|
 | **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — |
 | **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — |
-| **Rebar** | #15 rebar portion | 金屬製品類 | **Tier 1** | 10% over 1 year |
-| **Steel & Metal Supply** | #11 sheet pile steel, #13/17 structural steel & sections | 金屬製品類 | **Tier 2** | 5% over 1 year |
-| **Cement & Concrete Supply** | #14/21/22 grouting materials (cement, bentonite), #15/16 ready-mixed concrete | 水泥及其製品類 | **Tier 2** | 5% over 1 year |
-| **Civil Works — Labour & Plant** | #7–10 (excavation), #12 (sheet pile install), #14/21/22 (grouting install), #15/16 (formwork + pour), #13/17 (steel install), #18 (monitoring), #19, #20 (microtunneling) | 總指數 | **Tier 3** | 2.5% over 1 year |
+| **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | 金屬製品類 | Tier 2 | 5% |
+| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% |
+| **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% |
+| **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% |
+| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% |
+| **Concrete — Material Supply** | #15, 16 (rebar + ready-mixed concrete) | 金屬製品類 + 水泥及其製品類 | Tier 1 + Tier 2 | 10% / 5% |
+| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% |
+| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% |
+| **Steel — Material Supply** | #13, 17 (fabrication, section steel, plates) | 金屬製品類 | Tier 2 | 5% |
+| **Steel — Installation** | #13, 17 (hoisting, welding, assembly + crane) | 總指數 | Tier 3 | 2.5% |
+| **Monitoring Instruments** | #18 (inclinometers, piezometers, dataloggers) | 總指數 | Tier 3 | 2.5% |
+| **Microtunneling Works** | #20 (2.4mφ pipe jacking) | 總指數 | Tier 3 | 2.5% |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — |
 
-> **Five indexable lines:** the entire scope maps to exactly three indices — 金屬製品類 (T1 rebar + T2 steel), 水泥及其製品類 (T2 materials), and 總指數 (T3 labour/plant). No Tier 3 splitting: all installation, earthworks, formwork, placement, monitoring, and microtunneling share the same 總指數 Tier 3 treatment.
-
-> **DSW triggers — see §4c.3.** Within the Civil Works (Tier 3) line, five sub-activities have statutory DSW triggers under the Gazette: sheet piling (NT$35M), grouting (NT$35M), formwork (NT$30M), concrete placement (NT$3M excl. material), and steel installation (NT$5M excl. material). Microtunneling is DSW by technique. These are enforcement triggers — if a sub-activity's client-facing price reaches its threshold, certified technicians become mandatory. The material supply lines carry no DSW obligation.
+> **Supply/installation split:** where the Gazette DSW trigger excludes material costs (steel: NT$5M excl. material, concrete placement: NT$3M excl. material), the split is self-documenting — the trigger applies to the installation line only. For sheet piling and grouting (NT$35M full amount) and formwork (NT$30M full amount), the installation line carries the total work value. DSW triggers and staffing ratios per item are detailed in §4c.3.
 
 > **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
 >
