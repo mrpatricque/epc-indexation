@@ -375,9 +375,9 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 - Civil Code Art 127(7) — two-year statute of limitations on contractor remuneration claims
 - Construction Industry Act (營造業法, 2019-06-19) Art 7 & 25 — full-time engineer licensing requirements for specialized works; comprehensive contractors may subcontract specialized works unless self-performance required by orderer
 
-**DSW technician standards (primary source):**
-- **Executive Yuan Gazette, Vol. 016, Issue 097** (25 May 2010) — "Table of Standards on the Types, Ratios, or Numbers of Technicians Required for Specific Construction Items of Specialized Construction Works in the Construction Industry." Joint order of MOI/CLA (台內營中字 No. 0980812380 / 勞中一字 No. 0990100061).
-- ⚠️ **Threshold values are 2010 figures.** Apply CPC index adjustment (2010→2026) before using. The 2018 MOI Enforcement Rules amendment raised several thresholds (e.g., civil engineering NT$6M → NT$7.2M). Categories and technician types remain authoritative.
+**DSW technician standards:**
+- **Primary source — technician categories & ratios** (still current): **Executive Yuan Gazette, Vol. 016, Issue 097** (25 May 2010) — "Table of Standards on the Types, Ratios, or Numbers of Technicians Required for Specific Construction Items of Specialized Construction Works in the Construction Industry" (營造業專業工程特定施工項目應置之技術士種類比率或人數標準表). Joint order of MOI/CLA (台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). ⚠️ **This 2010 table has not been superseded** — the technician categories and ratios remain authoritative as of 2026. Current version tracked on MOI GLRS: https://glrs.moi.gov.tw/LawContent.aspx?id=FL031043.
+- **Secondary source — financial thresholds (updated 2018)**: **Construction Industry Act Enforcement Rules** (營造業法施行細則), amended 22 August 2018 (MOI Order 台內營字第1070810856號). Raised several financial thresholds to account for CPC index inflation over 10 years — e.g., civil engineering threshold NT$6M → NT$7.2M. The 2010 table's monetary values must be indexed from 2010 to present before use; the enforcement rules amendment confirms this methodology.
 
 **PCC guidance:**
 - Circular 1110100555 (22 Dec 2022) — four amendments including: price adjustment based on the **previous month's** index; uniform application across all contract line items; advance payments not deducted from the adjustment calculation
