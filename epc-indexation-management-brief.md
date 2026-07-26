@@ -322,23 +322,23 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **12 DPL lines** — supply and installation split per construction item, each with its own index tier:
 
-| DPL Line | Contents (merged from items #) | Index | Tier | Threshold |
-|----------|-------------------------------|-------|------|-----------|
-| **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — |
-| **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — |
-| **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | 金屬製品類 | Tier 2 | 5% |
-| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% |
-| **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% |
-| **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% |
-| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% |
-| **Concrete — Material Supply** | #15, 16 (rebar + ready-mixed concrete) | 金屬製品類 + 水泥及其製品類 | Tier 1 + Tier 2 | 10% / 5% |
-| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% |
-| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% |
-| **Steel — Material Supply** | #13, 17 (fabrication, section steel, plates) | 金屬製品類 | Tier 2 | 5% |
-| **Steel — Installation** | #13, 17 (hoisting, welding, assembly + crane) | 總指數 | Tier 3 | 2.5% |
-| **Monitoring Instruments** | #18 (inclinometers, piezometers, dataloggers) | 總指數 | Tier 3 | 2.5% |
-| **Microtunneling Works** | #20 (2.4mφ pipe jacking) | 總指數 | Tier 3 | 2.5% |
-| *(Business Tax)* | #24 | Removed — applied to total | — | — |
+| DPL Line | Contents (merged from items #) | Index | Tier | Index threshold | DSW trigger (Gazette Vol. 016, Iss. 097) |
+|----------|-------------------------------|-------|------|----------------|------------------------------------------|
+| **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — | — |
+| **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — | — |
+| **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
+| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% | **NT$35M** (full amount) — Foundation works, retaining walls |
+| **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
+| **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% | — (material supply only) |
+| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% | **NT$35M** (full amount) — Foundation works, soil improvement & grouting |
+| **Concrete — Material Supply** | #15, 16 (rebar + ready-mixed concrete) | 金屬製品類 + 水泥及其製品類 | Tier 1 + Tier 2 | 10% / 5% | — (material supply only) |
+| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% | **NT$30M** (full amount) — Formwork works |
+| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% | **NT$3M excl. material** — Ready-mixed concrete placement |
+| **Steel — Material Supply** | #13, 17 (fabrication, section steel, plates) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
+| **Steel — Installation** | #13, 17 (hoisting, welding, assembly + crane) | 總指數 | Tier 3 | 2.5% | **NT$5M excl. material** — Steel structure, hoisting & assembly |
+| **Monitoring Instruments** | #18 (inclinometers, piezometers, dataloggers) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
+| **Microtunneling Works** | #20 (2.4mφ pipe jacking) | 總指數 | Tier 3 | 2.5% | **DSW by technique** — no value trigger (category never populated in Gazette) |
+| *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
 
 > **Supply/installation split:** where the Gazette DSW trigger excludes material costs (steel: NT$5M excl. material, concrete placement: NT$3M excl. material), the split is self-documenting — the trigger applies to the installation line only. For sheet piling and grouting (NT$35M full amount) and formwork (NT$30M full amount), the installation line carries the total work value. DSW triggers and staffing ratios per item are detailed in §4c.3.
 
