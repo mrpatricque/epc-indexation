@@ -322,18 +322,18 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **8–10 DPL lines**:
 
-| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW threshold** |
+| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW threshold (Gazette Vol. 016, Iss. 097)** |
 |----------|-------------------------------|------------|-------|------|-----------|------|-------------------|
 | **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — | No | — |
 | **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — | No | — |
-| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No | — |
-| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No | — |
-| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No | — |
-| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% | No | — |
-| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% | No | — |
-| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% | No | — |
-| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | **No DSW category exists** — monitoring is not listed in the 2010 Gazette table. Treat as standard civil works. If client insists: push for NT$35M foundation-works threshold by analogy. | — |
-| **Microtunneling Works** | #20 (pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 for argument | 總指數 | Tier 3 | 2.5% | **Yes — unavoidable** | None (DSW by nature of technique) |
+| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No — material supply is not a work activity. DSW applies to installation, not procurement. | — |
+| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **No — below threshold.** Standard piling by general contractor. | **NT$35M** (Foundation works — retaining walls). Current scope ~NT$15–25M — well under. |
+| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No — general excavation/backfill is not a DSW category in the Gazette table. | — (no applicable category) |
+| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% | **No — below threshold.** General contractor can self-perform. | **NT$35M** (Foundation works — soil improvement & grouting). Current scope ~NT$8–15M — well under. |
+| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% | No — below both applicable thresholds. | **NT$30M** (Formwork works) + **NT$3M excl. material** (R-M concrete placement). Formwork scope ~NT$10–20M; concrete placement labour < NT$3M. |
+| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% | **No — below threshold** if installation cost kept under NT$5M. Watch: material costs are excluded from the trigger calculation. | **NT$5M excl. material** (Steel structure — hoisting & assembly). Installation portion is the trigger — keep fabrication separate. |
+| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | No — monitoring is not listed as a DSW category in the Gazette table. | — (no applicable category) |
+| **Microtunneling Works** | #20 (pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 for argument | 總指數 | Tier 3 | 2.5% | **Yes — unavoidable DSW.** No statutory trigger defined — treated as DSW by technique regardless of value. | None. Underground pipeline works (Art. 8(7)) never added to the 2010 table. |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — | — | — |
 
 > **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
