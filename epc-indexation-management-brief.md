@@ -287,7 +287,7 @@ Designated Specialised Work is a **personnel qualification issue**, not an index
 
 ---
 
-## 4c. TUNGHISIAO MT+SHAFT — SUBCONTRACTOR SCOPE MAPPING
+## 4c. Tunghsiao MT+Shaft — Subcontractor Scope Mapping
 
 The following 24 work items were provided by the subcontractor for the Tunghsiao landfall shaft and 2.4m microtunneling scope. The table below maps each item to: (a) advice on how to present it in the Detailed Price List to the client, (b) the correct indexation reference, category, and threshold, and (c) whether Designated Specialised Work treatment applies.
 
@@ -342,6 +342,8 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 
 ### 4c.3 DSW strategy — thresholds and rationale
 
+> 💬 **Discussed with site directors James & Su at Tunghsiao on 21-Jul-2026.** Their findings confirmed: HHC's "below threshold" claim must be verified by category, not by subcontractor aggregate; sheet pile installation is standard piling executable by the general contractor (no DSW); pipe jacking is the only unavoidable DSW item.
+
 **User directive: avoid DSW qualification where possible.** Above the DSW threshold, certified/specialised personnel must be contracted — an unnecessary cost and administrative burden for items the main contractor can execute. Only items that are *genuinely non-executable* by a general civil contractor should go DSW.
 
 **Revised DSW policy:**
@@ -371,6 +373,11 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 - Government Procurement Act Art 63(1) — mandates use of PCC model contracts for public procurement
 - PCC Model Contract for Engineering Procurement (工程採購契約範本 v.113.12.26) — includes the three-tier indexation mechanism as a standard clause
 - Civil Code Art 127(7) — two-year statute of limitations on contractor remuneration claims
+- Construction Industry Act (營造業法, 2019-06-19) Art 7 & 25 — full-time engineer licensing requirements for specialized works; comprehensive contractors may subcontract specialized works unless self-performance required by orderer
+
+**DSW technician standards (primary source):**
+- **Executive Yuan Gazette, Vol. 016, Issue 097** (25 May 2010) — "Table of Standards on the Types, Ratios, or Numbers of Technicians Required for Specific Construction Items of Specialized Construction Works in the Construction Industry." Joint order of MOI/CLA (台內營中字 No. 0980812380 / 勞中一字 No. 0990100061).
+- ⚠️ **Threshold values are 2010 figures.** Apply CPC index adjustment (2010→2026) before using. The 2018 MOI Enforcement Rules amendment raised several thresholds (e.g., civil engineering NT$6M → NT$7.2M). Categories and technician types remain authoritative.
 
 **PCC guidance:**
 - Circular 1110100555 (22 Dec 2022) — four amendments including: price adjustment based on the **previous month's** index; uniform application across all contract line items; advance payments not deducted from the adjustment calculation
