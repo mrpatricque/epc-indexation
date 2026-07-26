@@ -327,30 +327,32 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — | — |
 | **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — | — |
 | **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
-| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% | **NT$35M** (full amount) — Foundation works, retaining walls |
+| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% | **NT$85M** (full) — Foundation: retaining walls |
 | **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
 | **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% | — (material supply only) |
-| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% | **NT$35M** (full amount) — Foundation works, soil improvement & grouting |
+| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% | **NT$85M** (full) — Foundation: soil improvement & grouting |
 | **Concrete — Material Supply** | #15, 16 (rebar + ready-mixed concrete) | 金屬製品類 + 水泥及其製品類 | Tier 1 + Tier 2 | 10% / 5% | — (material supply only) |
-| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% | **NT$30M** (full amount) — Formwork works |
-| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% | **NT$3M excl. material** — Ready-mixed concrete placement |
+| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% | **NT$70M** (full) — Formwork works |
+| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% | **NT$8M excl. material** — Ready-mixed concrete placement |
 | **Steel — Material Supply** | #13, 17 (fabrication, section steel, plates) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
-| **Steel — Installation** | #13, 17 (hoisting, welding, assembly + crane) | 總指數 | Tier 3 | 2.5% | **NT$5M excl. material** — Steel structure, hoisting & assembly |
+| **Steel — Installation** | #13, 17 (hoisting, welding, assembly + crane) | 總指數 | Tier 3 | 2.5% | **NT$25M excl. material** — Steel structure, hoisting & assembly |
 | **Monitoring Instruments** | #18 (inclinometers, piezometers, dataloggers) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
 | **Microtunneling Works** | #20 (2.4mφ pipe jacking) | 總指數 | Tier 3 | 2.5% | **DSW by technique** — no value trigger (category never populated in Gazette) |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
 
-> **Supply/installation split:** where the Gazette DSW trigger excludes material costs (steel: NT$5M excl. material, concrete placement: NT$3M excl. material), the split is self-documenting — the trigger applies to the installation line only. For sheet piling and grouting (NT$35M full amount) and formwork (NT$30M full amount), the installation line carries the total work value. DSW triggers and staffing ratios per item are detailed in §4c.3.
+> **Supply/installation split:** where the Gazette DSW trigger excludes material costs (steel: NT$25M excl. material, concrete placement: NT$8M excl. material), the split is self-documenting — the trigger applies to the installation line only. For sheet piling and grouting (NT$85M, Foundation category) and formwork (NT$70M), the installation line carries the full work value. DSW triggers and staffing ratios per item are detailed in §4c.3.
 
-> **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
+> **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). The table below shows the 2012+ effective top-tier staffing escalation levels. All amounts in NTD nominal (2012 values — these are fixed statutory thresholds, not indexed):
 >
-> | DSW Category (Art. 8) | Relevant Works in This Project | Statutory Trigger (2012+) | Staffing Requirement |
+> | DSW Category (Art. 8) | Relevant Works in This Project | Statutory Trigger (2012+, top tier) | Staffing Requirement |
 > |---|---|---|---|
-> | **Foundation works** — retaining walls, soil improvement & grouting, anchor piles | Sheet pile retaining walls, jet/compaction grouting | **NT$35,000,000+** per item | 1–2+ technicians (tiered at NT$50M, NT$85M) |
-> | **Steel structure works** — hoisting & assembly of steel components | Shaft steel structures (supports, mirror frame) | **NT$5,000,000+** (excl. material costs) | 1–2+ technicians (tiered at NT$10M, NT$25M) |
-> | **Formwork works** — structural formwork | Shaft concrete formwork (base slab, reaction wall) | **NT$30,000,000+** | 1–2+ technicians (tiered at NT$40M, NT$70M) |
-> | **Ready-mixed concrete** — placement | Shaft concrete pouring | **NT$3,000,000+** (excl. material costs) | 1–2+ technicians (tiered at NT$5M, NT$8M) |
+> | **Foundation works** — retaining walls, soil improvement & grouting, anchor piles | Sheet pile retaining walls, jet/compaction grouting | **NT$85,000,000+** | 2+ technicians; +1 per NT$35M above NT$85M |
+> | **Steel structure works** — hoisting & assembly | Shaft steel structures (supports, mirror frame) | **NT$25,000,000+** (excl. material costs) | 2+ technicians; +1 per NT$15M above NT$25M |
+> | **Formwork works** — structural formwork | Shaft concrete formwork (base slab, reaction wall) | **NT$70,000,000+** | 2+ technicians; +1 per NT$30M above NT$70M |
+> | **Ready-mixed concrete** — placement | Shaft concrete pouring | **NT$8,000,000+** (excl. material costs) | 2+ technicians; +1 per NT$3M above NT$8M |
 > | **Underground pipeline works** (Art. 8, Item 7) | 2.4mφ pipe jacking | **Not listed in the 2010 table** — no statutory trigger defined | No technician ratio prescribed in this table |
+
+> **DSW threshold indexation consideration:** the Gazette thresholds are nominal 2012 NTD values and contain no automatic indexation mechanism. Applying the same CCI escalation logic used for the contract price — 總指數 Tier 3 (2.5% threshold) over 14 years — would inflate e.g. NT$85M → ~NT$110M–130M (depending on the 2012→2026 CCI delta). This is **not a statutory requirement** but could be raised in negotiations where the client insists on strict 2012 nominal amounts. The EPC contract's indexation clause applies to the *price*, not to regulatory triggers — but the economic logic of inflation erosion is defensible in a commercial discussion.
 >
 > **How to use this table:** each trigger amount is the client-facing price at which the Construction Industry Act requires certified technicians. Compare against the actual price per line item in the client contract. Items without a Gazette category (earthworks, monitoring, material supply) have no statutory DSW obligation. Microtunneling is treated as DSW regardless of value — the Gazette never defined a trigger for underground pipeline works (Art. 8 Item 7), but the technique requires certified crew in practice.
 
