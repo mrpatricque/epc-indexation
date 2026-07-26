@@ -322,18 +322,18 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **8–10 DPL lines**:
 
-| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW threshold (Gazette Vol. 016, Iss. 097)** |
+| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW trigger (Gazette Vol. 016, Iss. 097)** |
 |----------|-------------------------------|------------|-------|------|-----------|------|-------------------|
-| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — | No | — |
+| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — | No — not a construction work activity | — |
 | **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — | No | — |
-| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No — material supply is not a work activity. DSW applies to installation, not procurement. | — |
-| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **No — below threshold.** Standard piling by general contractor. | **NT$35M** (Foundation works — retaining walls). Current scope ~NT$15–25M — well under. |
-| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No — general excavation/backfill is not a DSW category in the Gazette table. | — (no applicable category) |
-| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% | **No — below threshold.** General contractor can self-perform. | **NT$35M** (Foundation works — soil improvement & grouting). Current scope ~NT$8–15M — well under. |
-| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% | No — below both applicable thresholds. | **NT$30M** (Formwork works) + **NT$3M excl. material** (R-M concrete placement). Formwork scope ~NT$10–20M; concrete placement labour < NT$3M. |
-| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% | **No — below threshold** if installation cost kept under NT$5M. Watch: material costs are excluded from the trigger calculation. | **NT$5M excl. material** (Steel structure — hoisting & assembly). Installation portion is the trigger — keep fabrication separate. |
-| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | No — monitoring is not listed as a DSW category in the Gazette table. | — (no applicable category) |
-| **Microtunneling Works** | #20 (pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 for argument | 總指數 | Tier 3 | 2.5% | **Yes — unavoidable DSW.** No statutory trigger defined — treated as DSW by technique regardless of value. | None. Underground pipeline works (Art. 8(7)) never added to the 2010 table. |
+| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No — DSW applies to work activities, not material procurement. The trigger below is for installation. | — |
+| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If client-facing price ≥ NT$35M → DSW mandatory** (certified technicians required per Gazette staffing ratios) | **NT$35M** — Foundation works (retaining walls), Art. 8 Item 2 |
+| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No — general excavation/backfill is not a DSW category in the Gazette table | — |
+| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% | **If client-facing price ≥ NT$35M → DSW mandatory** | **NT$35M** — Foundation works (soil improvement & grouting), Art. 8 Item 2 |
+| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% | **Two triggers:** if formwork portion ≥ NT$30M, OR if concrete placement labour ≥ NT$3M excl. material → DSW mandatory | **NT$30M** (Formwork works) + **NT$3M excl. material** (Ready-mixed concrete placement) |
+| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% | **If installation (labour) portion ≥ NT$5M excl. material → DSW mandatory.** Note: material costs excluded from trigger calculation. | **NT$5M excl. material** — Steel structure works (hoisting & assembly), Art. 8 Item 4 |
+| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | No — monitoring/instrumentation is not a DSW category in the Gazette table | — |
+| **Microtunneling Works** | #20 (pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 for argument | 總指數 | Tier 3 | 2.5% | **Yes — DSW by technique, no value trigger.** Underground pipeline works (Art. 8 Item 7) never added to the 2010 Gazette table. Treated as DSW regardless of price. | None (no statutory trigger defined) |
 | *(Business Tax)* | #24 | Removed — applied to total | — | — | — | — | — |
 
 > **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
@@ -346,26 +346,28 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 > | **Ready-mixed concrete** — placement | Shaft concrete pouring | **NT$3,000,000+** (excl. material costs) | 1–2+ technicians (tiered at NT$5M, NT$8M) |
 > | **Underground pipeline works** (Art. 8, Item 7) | 2.4mφ pipe jacking | **Not listed in the 2010 table** — no statutory trigger defined | No technician ratio prescribed in this table |
 >
-> **Implication for this project:** Standard civil works (sheet piling, formwork, concrete) are below their statutory DSW triggers if the per-item amounts are kept under the thresholds in the DPL breakdown. Microtunneling's DSW status does not rest on this table — it falls under Article 8(7) (地下管線工程), but the 2010 technician standards table never added a row for this category. In practice, pipe jacking is treated as DSW by the nature of the technique: it requires certified microtunneling crew (Ishihara/Terratec-class equipment, proprietary guidance system). The DPL manager should document this as "DSW by technique — no statutory threshold applies."
+> **How to use this table:** each trigger amount is the client-facing price at which the Construction Industry Act requires certified technicians. Compare against the actual price per line item in the client contract. Items without a Gazette category (earthworks, monitoring, material supply) have no statutory DSW obligation. Microtunneling is treated as DSW regardless of value — the Gazette never defined a trigger for underground pipeline works (Art. 8 Item 7), but the technique requires certified crew in practice.
 
-### 4c.3 DSW strategy — thresholds and rationale
+### 4c.3 DSW — statutory obligation thresholds
 
-> 💬 **Discussed with site directors James & Su at Tunghsiao on 21-Jul-2026.** Their findings confirmed: HHC's "below threshold" claim must be verified by category, not by subcontractor aggregate; sheet pile installation is standard piling executable by the general contractor (no DSW); pipe jacking is the only unavoidable DSW item.
+The Construction Industry Act (營造業法) Article 8 read with the Executive Yuan Gazette Vol. 016, Iss. 097 (2010) requires **certified technicians** on specific construction items when the client-facing price reaches or exceeds the statutory trigger. The question for each line item is: **does the price presented to the client cross the Gazette threshold?**
 
-**User directive: avoid DSW qualification where possible.** Above the DSW threshold, certified/specialised personnel must be contracted — an unnecessary cost and administrative burden for items the main contractor can execute. Only items that are *genuinely non-executable* by a general civil contractor should go DSW.
+Below is the complete list of DSW triggers that apply to this project's scope. Compare each against the client-facing price for that line item. If the price ≥ the trigger, certified technicians are mandatory per the staffing ratios in the Gazette table.
 
-**Revised DSW policy:**
+| Line item | Gazette category | Statutory trigger (2012+) | If triggered: staffing requirement |
+|-----------|-----------------|--------------------------|-----------------------------------|
+| **Sheet Pile — Installation** (#12) | Foundation works — retaining walls (Art. 8 Item 2) | **NT$35,000,000** | 1+ technician; tiered at NT$50M (2), NT$85M (4) |
+| **Grouting Works** (#14, 21, 22) | Foundation works — soil improvement & grouting (Art. 8 Item 2) | **NT$35,000,000** | 1+ technician; same tiering as above |
+| **Shaft Structural Concrete** (#15, 16) | Formwork works (Art. 8 Item 3) + Ready-mixed concrete placement (Art. 8 Item 6) | **NT$30,000,000** (formwork) + **NT$3,000,000 excl. material** (concrete placement) | Formwork: 1+ technician, tiered at NT$40M/70M. Concrete: 1+ technician, tiered at NT$5M/8M |
+| **Shaft Steel Structures** (#13, 17) | Steel structure — hoisting & assembly (Art. 8 Item 4) | **NT$5,000,000 excl. material** | 1+ technician; tiered at NT$10M (2), NT$25M (4) |
+| **Microtunneling Works** (#20) | Underground pipeline works (Art. 8 Item 7) | **No trigger in the 2010 Gazette table** — this category was never populated | Treated as DSW by technique regardless of value. Certified microtunneling crew required. |
+| **Monitoring Instruments** (#18) | — | No DSW category exists for monitoring/instrumentation | — |
+| **Shaft Earthworks** (#7–10, 19, 21 earthwork) | — | No DSW category exists for general excavation/backfill | — |
+| **Sheet Pile — Supply** (#11) | — | Material procurement is not a work activity; DSW applies to installation only | — |
 
-| Candidate | Can main contractor execute? | DSW? | Rationale |
-|-----------|------------------------------|------|-----------|
-| **2.4mφ Pipe Jacking** (#20) | ❌ No — requires microtunneling specialist (Ishihara/Terratec-class equipment, proprietary guidance system, experienced boring crew) | **Yes — unavoidable** | Not executable by general contractor regardless of threshold. Pipe jacking *is* the specialized trade. |
-| **Monitoring Instruments** (#18) | ✅ Yes — inclinometers and piezometers can be installed by general contractor; real-time datalogging and interpretation is the specialist part | **No DSW** — monitoring is not listed in the 2010 Gazette DSW table; no statutory trigger applies. If client insists on DSW classification, argue by analogy to foundation works (NT$35M threshold) — a typical monitoring package falls well below. |
-| **Sheet Pile Installation** (#12) | ✅ Yes — land-based vibro-hammer, standard piling | **No** — keep in main scope | Standard piling technique. Confirmed land-based. |
-| **All shaft civil/structural** (#7-10, 13-17, 19, 21-22) | ✅ Yes — standard concrete, steel, earthwork | **No** — keep in main scope | These are bread-and-butter civil works |
+**How to read this:** Take the client-facing price for each line item. If it reaches the trigger amount → the law requires certified technicians at the staffing level shown. If it doesn't → no statutory DSW obligation for that item. Microtunneling is the exception: treated as DSW regardless of price because the technique itself requires certified personnel and the Gazette never defined a value trigger for this category.
 
-**DSW thresholds — from Executive Yuan Gazette Vol. 016, Iss. 097 (2012+):**\n\n| Threshold | Source category | Applied to | Effect |\n|-----------|----------------|------------|--------|\n| **NT$35,000,000** | Foundation works — retaining walls | Sheet pile retaining wall scope | Sheet pile work would need to exceed NT$35M to trigger DSW. At ~NT$15–25M, it's well below — stays in main scope. |\n| **NT$35,000,000** | Foundation works — soil improvement & grouting | Jet/compaction grouting | Grouting scope is typically NT$8–15M — far below trigger. No DSW. |\n| **NT$5,000,000** (excl. material) | Steel structure works — hoisting & assembly | Shaft steel structures | The labour/installation portion of steel works. Stay under NT$5M installation cost to avoid DSW. |\n| **NT$30,000,000** | Formwork works | Shaft concrete formwork | Formwork scope ~NT$10–20M — below trigger. No DSW. |\n| **NT$3,000,000** (excl. material) | Ready-mixed concrete — placement | Concrete pouring works | Concrete placement labour is typically well under NT$3M per individual work package. No DSW. |\n| **No statutory trigger** | Underground pipeline works (Art. 8(7)) | 2.4mφ pipe jacking | The 2010 table never added a row for this category. In practice, treated as DSW by nature of technique — certified crew required regardless of value. |
-
-**Result:** only one unavoidable DSW item — 2.4mφ pipe jacking. All shaft civil/structural works, monitoring instruments, and formwork remain fully indexable under the main contract with the 3-tier PCC system. The statutory DSW thresholds from Executive Yuan Gazette Vol. 016, Iss. 097 are well above the per-item amounts for standard civil works on this project.
+**Source:** Executive Yuan Gazette Vol. 016, Iss. 097 (25 May 2010), MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061. The 2012+ thresholds shown above are the fully phased-in levels; the 2010–2011 transition numbers were higher.
 
 ---
 
