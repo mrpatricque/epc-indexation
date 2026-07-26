@@ -327,7 +327,7 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — | — |
 | **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — | — |
 | **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
-| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | 總指數 | Tier 3 | 2.5% | **NT$25M excl. material** — Steel structure, hoisting & assembly |
+| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract labour only — equipment moved to material) | 總指數 | Tier 3 | 2.5% | **NT$25M excl. material** — Steel structure (BELOW: NTD 25.0M < NT$25M) |
 | **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
 | **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% | — (material supply only) |
 | **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% | **NT$85M** (full) — Foundation: soil improvement & grouting |
@@ -364,7 +364,7 @@ Below is the complete list of DSW triggers that apply to this project's scope. C
 
 | Line item (from split DPL) | Gazette category | Statutory trigger (2012+, top tier) | If triggered: staffing requirement |
 |-----------|-----------------|--------------------------|-----------------------------------|
-| **Sheet Pile — Installation** | Steel structure — hoisting & assembly (Art. 8 Item 4) | **NT$25,000,000 excl. material** | 2+ technicians; +1 per NT$15M above NT$25M |
+| **Sheet Pile — Installation** | Steel structure — hoisting & assembly (Art. 8 Item 4) | **NT$25,000,000 excl. material** | **Below threshold** (NTD 25.0M installation-only) |
 | **Grouting (Shaft + Tunnel) — Installation** | Foundation works — soil improvement & grouting (Art. 8 Item 2) | **NT$85,000,000** (full amount) | 2+ technicians; same increment rules as sheet pile |
 | **Concrete — Formwork** | Formwork works (Art. 8 Item 3) | **NT$70,000,000** (full amount) | 2+ technicians; +1 per NT$30M above NT$70M |
 | **Concrete — Placement** | Ready-mixed concrete placement (Art. 8 Item 6) | **NT$8,000,000 excl. material** | 2+ technicians; +1 per NT$3M above NT$8M |
