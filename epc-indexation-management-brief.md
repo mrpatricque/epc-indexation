@@ -331,7 +331,8 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | **Shaft Earthworks & Protection** | #7–10, 19, 21 (excavation, backfill) | 總指數 | Tier 3 | 2.5% | — (no DSW category) |
 | **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | 水泥及其製品類 | Tier 2 | 5% | — (material supply only) |
 | **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | 總指數 | Tier 3 | 2.5% | **NT$85M** (full) — Foundation: soil improvement & grouting |
-| **Concrete — Material Supply** | #15, 16 (rebar + ready-mixed concrete) | 金屬製品類 + 水泥及其製品類 | Tier 1 + Tier 2 | 10% / 5% | — (material supply only) |
+| **Concrete — Material Supply (Rebar)** | #15, 16 (reinforcing bar) | 金屬製品類 — 鋼筋 | Tier 1 | 10% | — (material supply only) |
+| **Concrete — Material Supply (Ready-Mix)** | #15, 16 (ready-mixed concrete) | 水泥及其製品類 | Tier 2 | 5% | — (material supply only) |
 | **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | 總指數 | Tier 3 | 2.5% | **NT$70M** (full) — Formwork works |
 | **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | 總指數 | Tier 3 | 2.5% | **NT$8M excl. material** — Ready-mixed concrete placement |
 | **Steel — Material Supply** | #13, 17 (fabrication, section steel, plates) | 金屬製品類 | Tier 2 | 5% | — (material supply only) |
