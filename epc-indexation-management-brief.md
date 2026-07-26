@@ -320,27 +320,21 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 ### 4c.2 Simplified BOQ — recommended structure
 
-After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **12–14 DPL lines** (material supply and installation split into separate lines so DSW triggers apply cleanly to the work portion only):
+After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **5 indexable lines** — one per applicable tier — plus 2 excluded lump sums:
 
-| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW trigger (Gazette Vol. 016, Iss. 097)** |
-|----------|-------------------------------|------------|-------|------|-----------|------|-------------------|
-| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — | No — not a construction work activity | — |
-| **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — | No | — |
-| **Sheet Pile — Material Supply** | #11 (Type IV sheet pile procurement) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No — material supply only. DSW trigger applies to installation below. | — |
-| **Sheet Pile — Installation** | #12 (vibro-hammer drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If ≥ NT$35M → DSW mandatory** | **NT$35M** (full amount) — Foundation works, retaining walls (Art. 8 Item 2) |
-| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (excavation, backfill, protection) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No — general excavation/backfill is not a DSW category in the Gazette | — |
-| **Grouting — Material Supply** | #14, 21, 22 (cement, bentonite, admixtures) | ✅ Yes | 水泥及其製品類 | Tier 2 | 5% | No — material supply only | — |
-| **Grouting — Installation** | #14, 21, 22 (jet/compaction grouting labour + plant) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If ≥ NT$35M → DSW mandatory** | **NT$35M** (full amount) — Foundation works, soil improvement & grouting (Art. 8 Item 2) |
-| **Concrete — Material Supply** | #15, 16 (rebar, ready-mixed concrete) | ✅ Yes | 金屬製品類 (rebar T1) + 水泥及其製品類 (concrete T2) | Tier 1 + Tier 2 | 10% / 5% | No — material supply only | — |
-| **Concrete — Formwork** | #15, 16 (formwork labour + equipment) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If ≥ NT$30M → DSW mandatory** | **NT$30M** (full amount) — Formwork works (Art. 8 Item 3) |
-| **Concrete — Placement** | #15, 16 (pour labour + concrete pump) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If ≥ NT$3M excl. material → DSW mandatory** | **NT$3M excl. material** — Ready-mixed concrete placement (Art. 8 Item 6) |
-| **Steel — Material Supply** | #13, 17 (steel fabrication, section steel, plates) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No — material supply only | — |
-| **Steel — Installation** | #13, 17 (hoisting, welding, assembly labour + crane) | ✅ Yes | 總指數 | Tier 3 | 2.5% | **If ≥ NT$5M excl. material → DSW mandatory** | **NT$5M excl. material** — Steel structure, hoisting & assembly (Art. 8 Item 4) |
-| **Monitoring Instruments** | #18 (inclinometers, piezometers, dataloggers) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | No — monitoring/instrumentation is not a DSW category in the Gazette | — |
-| **Microtunneling Works** | #20 (2.4mφ pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 | 總指數 | Tier 3 | 2.5% | **Yes — DSW by technique, no value trigger.** Underground pipeline works (Art. 8 Item 7) never added to the 2010 Gazette table. | None (no statutory trigger defined) |
-| *(Business Tax)* | #24 | Removed — applied to total | — | — | — | — | — |
+| DPL Line | Contents (merged from items #) | Index | Tier | Threshold |
+|----------|-------------------------------|-------|------|-----------|
+| **Excluded — Lump Sum** | #1–4 (design, surveys, geotech) | — | — | — |
+| **Excluded — Lump Sum** | #5, 6, 23 (environmental compliance) | — | — | — |
+| **Rebar** | #15 rebar portion | 金屬製品類 | **Tier 1** | 10% over 1 year |
+| **Steel & Metal Supply** | #11 sheet pile steel, #13/17 structural steel & sections | 金屬製品類 | **Tier 2** | 5% over 1 year |
+| **Cement & Concrete Supply** | #14/21/22 grouting materials (cement, bentonite), #15/16 ready-mixed concrete | 水泥及其製品類 | **Tier 2** | 5% over 1 year |
+| **Civil Works — Labour & Plant** | #7–10 (excavation), #12 (sheet pile install), #14/21/22 (grouting install), #15/16 (formwork + pour), #13/17 (steel install), #18 (monitoring), #19, #20 (microtunneling) | 總指數 | **Tier 3** | 2.5% over 1 year |
+| *(Business Tax)* | #24 | Removed — applied to total | — | — |
 
-**Why split supply from installation?** Where the Gazette trigger excludes material costs (steel, concrete placement), a bundled line hides the split — someone must pull the unit price analysis to verify. Separate lines are self-documenting: the DSW trigger applies only to the installation/work line. Where the trigger is on the full amount (sheet piling, grouting, formwork), the installation line carries the total work value and the supply line is cleanly outside DSW scope.
+> **Five indexable lines:** the entire scope maps to exactly three indices — 金屬製品類 (T1 rebar + T2 steel), 水泥及其製品類 (T2 materials), and 總指數 (T3 labour/plant). No Tier 3 splitting: all installation, earthworks, formwork, placement, monitoring, and microtunneling share the same 總指數 Tier 3 treatment.
+
+> **DSW triggers — see §4c.3.** Within the Civil Works (Tier 3) line, five sub-activities have statutory DSW triggers under the Gazette: sheet piling (NT$35M), grouting (NT$35M), formwork (NT$30M), concrete placement (NT$3M excl. material), and steel installation (NT$5M excl. material). Microtunneling is DSW by technique. These are enforcement triggers — if a sub-activity's client-facing price reaches its threshold, certified technicians become mandatory. The material supply lines carry no DSW obligation.
 
 > **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
 >
