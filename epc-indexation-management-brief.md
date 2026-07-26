@@ -362,22 +362,35 @@ The Construction Industry Act (營造業法) Article 8 read with the Executive Y
 
 Below is the complete list of DSW triggers that apply to this project's scope. Compare each against the client-facing price for that line item. If the price ≥ the trigger, certified technicians are mandatory per the staffing ratios in the Gazette table.
 
-| Line item (from split DPL) | Gazette category | Statutory trigger (2012+) | If triggered: staffing requirement |
+| Line item (from split DPL) | Gazette category | Statutory trigger (2012+, top tier) | If triggered: staffing requirement |
 |-----------|-----------------|--------------------------|-----------------------------------|
-| **Sheet Pile — Installation** | Foundation works — retaining walls (Art. 8 Item 2) | **NT$35,000,000** (full amount) | 1+ technician; tiered at NT$50M (2), NT$85M (4) |
-| **Grouting — Installation** | Foundation works — soil improvement & grouting (Art. 8 Item 2) | **NT$35,000,000** (full amount) | 1+ technician; same tiering as above |
-| **Concrete — Formwork** | Formwork works (Art. 8 Item 3) | **NT$30,000,000** (full amount) | 1+ technician; tiered at NT$40M (2), NT$70M (4) |
-| **Concrete — Placement** | Ready-mixed concrete placement (Art. 8 Item 6) | **NT$3,000,000 excl. material** | 1+ technician; tiered at NT$5M (2), NT$8M (4) |
-| **Steel — Installation** | Steel structure — hoisting & assembly (Art. 8 Item 4) | **NT$5,000,000 excl. material** | 1+ technician; tiered at NT$10M (2), NT$25M (4) |
+| **Sheet Pile — Installation** | Foundation works — retaining walls (Art. 8 Item 2) | **NT$85,000,000** (full amount) | 2+ technicians; +1 per NT$35M above NT$85M |
+| **Grouting (Shaft + Tunnel) — Installation** | Foundation works — soil improvement & grouting (Art. 8 Item 2) | **NT$85,000,000** (full amount) | 2+ technicians; same increment rules as sheet pile |
+| **Concrete — Formwork** | Formwork works (Art. 8 Item 3) | **NT$70,000,000** (full amount) | 2+ technicians; +1 per NT$30M above NT$70M |
+| **Concrete — Placement** | Ready-mixed concrete placement (Art. 8 Item 6) | **NT$8,000,000 excl. material** | 2+ technicians; +1 per NT$3M above NT$8M |
+| **Steel — Installation** | Steel structure — hoisting & assembly (Art. 8 Item 4) | **NT$25,000,000 excl. material** | 2+ technicians; +1 per NT$15M above NT$25M |
 | **Microtunneling Works** | Underground pipeline works (Art. 8 Item 7) | **No trigger in the 2010 Gazette table** — category never populated | Treated as DSW by technique regardless of value |
-| Sheet Pile — Material Supply (#11) | — | Material supply — no DSW category | — |
-| Grouting — Material Supply (#14, 21, 22) | — | Material supply — no DSW category | — |
-| Concrete — Material Supply (#15, 16) | — | Material supply — no DSW category | — |
-| Steel — Material Supply (#13, 17) | — | Material supply — no DSW category | — |
-| Monitoring Instruments (#18) | — | No DSW category exists for monitoring | — |
-| Shaft Earthworks (#7–10, 19, 21) | — | No DSW category exists for excavation | — |
+| Sheet Pile — Material Supply | — | Material supply — no DSW category | — |
+| Grouting (Shaft + Tunnel) — Material Supply | — | Material supply — no DSW category | — |
+| Concrete — Material Supply | — | Material supply — no DSW category | — |
+| Steel — Material Supply | — | Material supply — no DSW category | — |
+| Monitoring Instruments | — | No DSW category exists for monitoring | — |
+| Shaft Earthworks | — | No DSW category exists for excavation | — |
 
 **How to read this:** Take the client-facing price for each line item. If it reaches the trigger amount → the law requires certified technicians at the staffing level shown. If it doesn't → no statutory DSW obligation for that item. Microtunneling is the exception: treated as DSW regardless of price because the technique itself requires certified personnel and the Gazette never defined a value trigger for this category.
+
+### 4c.4 Tier–Index Lookup Table
+
+A concise reference showing which tier–index combinations apply to this project. Use this alongside the main DPL table (§4c.2) to identify the escalation formula for each payment tranche.
+
+| Index (EN) | 指數 (CN) | Tier | Threshold | DPL Lines | Notes |
+|-----------|---------|------|----------|-----------|-------|
+| **General CCI** | 總指數 | Tier 3 | 2.5% | SP-INS, EW-01, EW-02, GR-SH-INS, GR-TN-INS, CO-FRM, CO-PLC, ST-INS, MN-01, MT-01 | Covers installation, labour, and plant for all construction items. MT-01 defaults here: no dedicated underground pipeline index exists in the EPC schedule. |
+| **Metal Products** | 金屬製品類 | Tier 2 | 5% | SP-MAT, ST-MAT (and CO-MAT rebar portion) | Sheet pile procurement (Type IV steel) and shaft structural steel. |
+| **Cement & Products** | 水泥及其製品類 | Tier 2 | 5% | GR-SH-MAT, GR-TN-MAT (and CO-MAT concrete portion) | Cement, bentonite, admixtures for grouting; ready-mixed concrete. |
+| **Metal Prod. + Cement** (composite) | 金屬製品類＋水泥及其製品類 | Tier 1 + 2 | 10% / 5% | CO-MAT only | Concrete material supply is a composite line: rebar → Tier 1 (金屬製品類, 10% escalation trigger) and ready-mixed concrete → Tier 2 (水泥及其製品類, 5%). Escalation is calculated per-material, not blended. |
+
+**How to use:** for a given DPL line, look up its index and tier in the main §4c.2 table, then cross-reference this table for the escalation formula. Lines on 總指數 Tier 3 escalate only when CCI moves ≥2.5% from the base month. Lines on 金屬製品類 Tier 2 escalate at ≥5% from that sub-index. The composite line CO-MAT triggers escalation separately for each material based on its own sub-index and threshold.
 
 **Source:** Executive Yuan Gazette Vol. 016, Iss. 097 (25 May 2010), MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061. The 2012+ thresholds shown above are the fully phased-in levels; the 2010–2011 transition numbers were higher.
 
