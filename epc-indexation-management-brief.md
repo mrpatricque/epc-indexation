@@ -85,11 +85,10 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 ## 4. WHAT TO DO
 
 **Now (July 2026):**
-1. Verify that the price adjustment clause has **not been waived** in the Special Conditions of your contract (some procuring agencies check a box opting out — if so, the automatic mechanism is void and you must fall back on Article 227-2 of the Civil Code)
-2. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month, June 2025 — confirmed by Contract Section 40.7)
-3. **Map your steel scope and all BOQ items to PCC cost types**: use the mapping in Section 4a — but exclude all non-direct-cost items per [Section 4b](#4b-contract-clauses--what-the-agreement-actually-says) (engineering, management, profit, insurance, taxes). Only direct construction costs are adjustable.
-4. **Identify items excluded from the Construction Price Index**: proprietary equipment, specialised techniques not in DGBAS dataset — confirm whether they appear in the index. If not, they are non-adjustable per Contract Section 40.6. This is an indexation question — separate from DSW.
-5. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
+1. Confirm the correct base index month: was your tender an open tender or a negotiated/restricted tender? (open = bid opening month, June 2025 — confirmed by Contract Section 40.7)
+2. **Map your steel scope and all BOQ items to PCC cost types**: use the mapping in Section 4a — but exclude all non-direct-cost items per [Section 4b](#4b-contract-clauses--what-the-agreement-actually-says) (engineering, management, profit, insurance, taxes). Only direct construction costs are adjustable.
+3. **Identify items excluded from the Construction Price Index**: proprietary equipment, specialised techniques not in DGBAS dataset — confirm whether they appear in the index. If not, they are non-adjustable per Contract Section 40.6. This is an indexation question — separate from DSW.
+4. Download the current CCI dataset from data.gov.tw (dataset 8246, updated monthly)
 
 **Ongoing (until project completion):**
 1. Track the monthly CCI release (published around the 5th of each following month)
@@ -98,7 +97,6 @@ Source: DGBAS Construction Cost Index, dataset prO501aim.xml (data.gov.tw). Base
 
 **Watch out for:**
 - **Delay attributable to you**: if work is performed later than planned due to contractor-caused delay, you must use the **lower of the two** months' indices (planned vs. actual). You do not benefit from inflation that occurred because you were late.
-- **The waiver trap**: some agencies sneak a checkbox into the tender documents that disables price adjustment entirely. Industry groups like AmCham Taiwan lobby against this practice, but it remains common. Check your Special Conditions.
 
 ---
 
@@ -314,7 +312,7 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 | 17 | Mirror Frame — Working Shaft | 0512500008 | **Merge** into "Shaft Steel Structures & Accessories". Steel fabrication + install. Split ~70/30 material/install. | 金屬製品類 / 總指數 | Metal Products + General CCI | **Tier 2** (5%) / **Tier 3** (2.5%) | No |
 | 18 | Monitoring Instruments | 0249500024 | **Indexation: probably Tier 3.** Physical instruments (inclinometers, piezometers) may qualify under Equipment Rental index (機具設備租金類, Tier 3, 2.5%) if rental-based; otherwise General CCI. Confirm with subconsultant how items appear in their cost build-up. **DSW: avoid.** Split approach — general contractor installs instruments, specialist does datalogging/interpretation as minor consultancy. If DSW unavoidable: push for NTD 10M+ threshold. | 機具設備租金類 or 總指數 | Equipment Rental or General CCI | **Tier 3** — 2.5% | **Avoid DSW** (see §4c.3) |
 | 19 | Temporary Earthwork Storage Fee | 0232340004 | **Merge** into "Shaft Earthworks & Protection" or site overhead. Logistics/handling — borderline direct cost. Safer to treat as site overhead (excluded) than to claim indexation on a fee. | — | (excluded — not direct construction) | — | No |
-| 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **Indexation: excluded.** Pipe jacking rig, bentonite system, and control room not listed in CPC index → no adjustment per Section 40.6. Pipe material (prefab concrete) is in the index (Cement & Products Tier 2, 5%) but index is at -0.93% → 0% recoverable regardless. **DSW: unavoidable.** Requires certified microtunneling crew (Ishihara/Terratec-class equipment, proprietary guidance). Not executable by general contractor. DSW by nature of technique, not by value — threshold irrelevant. | — | — | — | **Yes** — unavoidable DSW (certified personnel) |
+| 20 | 2.4mφ Pipe Jacking | 02531A2N811 | **Indexation: Tier 3 (General CCI) is defensible.** The pipe jacking rig, bentonite system, and control room are specialised equipment not individually listed in the CPC index. However, the **absence of a specific material index does not exclude the item from the general index** — the General Construction Index (總指數, Tier 3, 2.5% threshold) exists precisely as a catch-all for scope that has no dedicated material category (cf. offshore works in Section 4a.5, which follow the same logic). Counter-argument: the client may invoke Section 40.6's "items not listed in the index" provision to exclude it. Recommended position: assert Tier 3; if challenged, fall back to the data-note principle in Section 6 (supplier invoices + subcontractor pricing as tailored evidence). **Current index movement (+6.4%) yields ~3.9% on the microtunnel direct-cost portion — the largest single recovery item in the project. DSW: unavoidable.** Pipe jacking requires certified microtunneling crew (Ishihara/Terratec-class equipment, proprietary guidance). Not executable by general contractor. DSW by nature of technique, not by value — threshold irrelevant. | — | — | — | **Yes** — unavoidable DSW (certified personnel) |
 | 21 | Soil Backfill & Grouting (incl. tunnel backfill) | 02341A0003 | **Merge** into "Shaft Earthworks & Protection" (earthwork portion) + "Grouting Works" (grout portion). Split if significant grout volume. | 總指數 / 水泥類 | General CCI + Cement & Products | **Tier 3** (2.5%) / **Tier 2** (5%) | No |
 | 22 | Tunnel End Grouting | 0331005204 | **Merge** into "Grouting Works". Same treatment as #14. | 水泥類 / 總指數 | same as #14 | same as #14 | No |
 | 23 | Cetacean Observation | 01572C0004 | **Merge** into "Environmental Compliance — Lump Sum". Environmental monitoring → excluded from indexation (Section 40.7). | — | — | — | No |
@@ -324,21 +322,31 @@ The following 24 work items were provided by the subcontractor for the Tunghsiao
 
 After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor items to **8–10 DPL lines**:
 
-| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold |
-|----------|-------------------------------|------------|-------|------|-----------|
-| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — |
-| **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — |
-| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% |
-| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% |
-| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% |
-| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% |
-| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% |
-| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% |
-| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% |
-| **Microtunneling Works** | #20 (pipe jacking) | ❌ No — not in CPC index (Sec 40.6) | — | — | — |
-| *(Business Tax)* | #24 | Removed — applied to total | — | — | — |
+| DPL Line | Contents (merged from items #) | Indexable? | Index | Tier | Threshold | **DSW?** | **DSW threshold** |
+|----------|-------------------------------|------------|-------|------|-----------|------|-------------------|
+| **Preliminary Works — Lump Sum** | #1–4 (design, surveys, geotech) | ❌ No — excluded | — | — | — | No | — |
+| **Environmental Compliance — Lump Sum** | #5, 6, 23 (audits, cetacean) | ❌ No — excluded | — | — | — | No | — |
+| **Sheet Pile — Supply (Type IV, L=18m)** | #11 (material only) | ✅ Yes | 金屬製品類 | Tier 2 | 5% | No | — |
+| **Sheet Pile — Installation** | #12 (drive & extract) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No | — |
+| **Shaft Earthworks & Protection** | #7, 8, 9, 10, 19, 21 (earthwork portion) | ✅ Yes | 總指數 | Tier 3 | 2.5% | No | — |
+| **Grouting Works** | #14, 21 (grout portion), 22 | ✅ Yes | 水泥類 + 總指數 | Tier 2 + Tier 3 | 5% / 2.5% | No | — |
+| **Shaft Structural Concrete** | #15, 16 (base slab, reaction wall) | ✅ Yes | 金屬類 T1 + 水泥類 T2 + 總指數 T3 | Tier 1/2/3 | 10%/5%/2.5% | No | — |
+| **Shaft Steel Structures & Accessories** | #13, 17 (supports, mirror frame) | ✅ Yes | 金屬類 + 總指數 | Tier 1/2 + Tier 3 | 10%/5%/2.5% | No | — |
+| **Monitoring Instruments** | #18 (installation in main scope) | ✅ Yes | 機具設備租金類 or 總指數 | Tier 3 | 2.5% | **No DSW category exists** — monitoring is not listed in the 2010 Gazette table. Treat as standard civil works. If client insists: push for NT$35M foundation-works threshold by analogy. | — |
+| **Microtunneling Works** | #20 (pipe jacking) | ⚠️ **Defensible** — assert Tier 3 (General CCI); see §4c.1 item 20 for argument | 總指數 | Tier 3 | 2.5% | **Yes — unavoidable** | None (DSW by nature of technique) |
+| *(Business Tax)* | #24 | Removed — applied to total | — | — | — | — | — |
 
-**Nine indexable lines, two non-indexable lumps, one DSW scope (pipe jacking). No tax line. DSW = certified personnel required — independent of indexability.**
+> **DSW thresholds — statutory, from Executive Yuan Gazette Vol. 016, Iss. 097** (25 May 2010, MOI/CLA Joint Order 台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). These are **hard regulatory triggers**, not strategic recommendations. The table below shows the 2012+ effective levels (the 2010–2011 phase-in numbers were higher). All amounts in NTD:
+>
+> | DSW Category (Art. 8) | Relevant Works in This Project | Statutory Trigger (2012+) | Staffing Requirement |
+> |---|---|---|---|
+> | **Foundation works** — retaining walls, soil improvement & grouting, anchor piles | Sheet pile retaining walls, jet/compaction grouting | **NT$35,000,000+** per item | 1–2+ technicians (tiered at NT$50M, NT$85M) |
+> | **Steel structure works** — hoisting & assembly of steel components | Shaft steel structures (supports, mirror frame) | **NT$5,000,000+** (excl. material costs) | 1–2+ technicians (tiered at NT$10M, NT$25M) |
+> | **Formwork works** — structural formwork | Shaft concrete formwork (base slab, reaction wall) | **NT$30,000,000+** | 1–2+ technicians (tiered at NT$40M, NT$70M) |
+> | **Ready-mixed concrete** — placement | Shaft concrete pouring | **NT$3,000,000+** (excl. material costs) | 1–2+ technicians (tiered at NT$5M, NT$8M) |
+> | **Underground pipeline works** (Art. 8, Item 7) | 2.4mφ pipe jacking | **Not listed in the 2010 table** — no statutory trigger defined | No technician ratio prescribed in this table |
+>
+> **Implication for this project:** Standard civil works (sheet piling, formwork, concrete) are below their statutory DSW triggers if the per-item amounts are kept under the thresholds in the DPL breakdown. Microtunneling's DSW status does not rest on this table — it falls under Article 8(7) (地下管線工程), but the 2010 technician standards table never added a row for this category. In practice, pipe jacking is treated as DSW by the nature of the technique: it requires certified microtunneling crew (Ishihara/Terratec-class equipment, proprietary guidance system). The DPL manager should document this as "DSW by technique — no statutory threshold applies."
 
 ### 4c.3 DSW strategy — thresholds and rationale
 
@@ -351,19 +359,13 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 | Candidate | Can main contractor execute? | DSW? | Rationale |
 |-----------|------------------------------|------|-----------|
 | **2.4mφ Pipe Jacking** (#20) | ❌ No — requires microtunneling specialist (Ishihara/Terratec-class equipment, proprietary guidance system, experienced boring crew) | **Yes — unavoidable** | Not executable by general contractor regardless of threshold. Pipe jacking *is* the specialized trade. |
-| **Monitoring Instruments** (#18) | ⚠️ Borderline — inclinometers and piezometers can be installed by general contractor; real-time datalogging and interpretation is the specialist part | **Avoid DSW if possible** — split scope: installation in main works, interpretation as separate small consultancy | If forced into DSW by client's procurement rules: NTD 10,000,000 threshold (high) |
+| **Monitoring Instruments** (#18) | ✅ Yes — inclinometers and piezometers can be installed by general contractor; real-time datalogging and interpretation is the specialist part | **No DSW** — monitoring is not listed in the 2010 Gazette DSW table; no statutory trigger applies. If client insists on DSW classification, argue by analogy to foundation works (NT$35M threshold) — a typical monitoring package falls well below. |
 | **Sheet Pile Installation** (#12) | ✅ Yes — land-based vibro-hammer, standard piling | **No** — keep in main scope | Standard piling technique. Confirmed land-based. |
 | **All shaft civil/structural** (#7-10, 13-17, 19, 21-22) | ✅ Yes — standard concrete, steel, earthwork | **No** — keep in main scope | These are bread-and-butter civil works |
 
-**DSW thresholds — set HIGH to minimize DSW scope:**
+**DSW thresholds — from Executive Yuan Gazette Vol. 016, Iss. 097 (2012+):**\n\n| Threshold | Source category | Applied to | Effect |\n|-----------|----------------|------------|--------|\n| **NT$35,000,000** | Foundation works — retaining walls | Sheet pile retaining wall scope | Sheet pile work would need to exceed NT$35M to trigger DSW. At ~NT$15–25M, it's well below — stays in main scope. |\n| **NT$35,000,000** | Foundation works — soil improvement & grouting | Jet/compaction grouting | Grouting scope is typically NT$8–15M — far below trigger. No DSW. |\n| **NT$5,000,000** (excl. material) | Steel structure works — hoisting & assembly | Shaft steel structures | The labour/installation portion of steel works. Stay under NT$5M installation cost to avoid DSW. |\n| **NT$30,000,000** | Formwork works | Shaft concrete formwork | Formwork scope ~NT$10–20M — below trigger. No DSW. |\n| **NT$3,000,000** (excl. material) | Ready-mixed concrete — placement | Concrete pouring works | Concrete placement labour is typically well under NT$3M per individual work package. No DSW. |\n| **No statutory trigger** | Underground pipeline works (Art. 8(7)) | 2.4mφ pipe jacking | The 2010 table never added a row for this category. In practice, treated as DSW by nature of technique — certified crew required regardless of value. |
 
-| Threshold | Applied to | Effect |
-|-----------|-----------|--------|
-| **NTD 20,000,000** per individual trade | Standard DSW qualification | Only the largest, most specialized packages breach this |
-| **NTD 10,000,000** for instrumentation/monitoring | Geotechnical monitoring | Keeps typical monitoring packages in main scope |
-| **None for microtunneling** | Pipe jacking is DSW by nature of work, not by value | Threshold irrelevant — the technique itself requires a specialist |
-
-**Result:** only one unavoidable DSW item — 2.4mφ pipe jacking. Monitoring instruments split: installation in main scope, data interpretation as a minor consultancy. All shaft works remain indexable under the main contract with the full 3-tier PCC system.
+**Result:** only one unavoidable DSW item — 2.4mφ pipe jacking. All shaft civil/structural works, monitoring instruments, and formwork remain fully indexable under the main contract with the 3-tier PCC system. The statutory DSW thresholds from Executive Yuan Gazette Vol. 016, Iss. 097 are well above the per-item amounts for standard civil works on this project.
 
 ---
 
@@ -376,8 +378,8 @@ After merging, the Tunghsiao MT+Shaft scope collapses from 24 subcontractor item
 - Construction Industry Act (營造業法, 2019-06-19) Art 7 & 25 — full-time engineer licensing requirements for specialized works; comprehensive contractors may subcontract specialized works unless self-performance required by orderer
 
 **DSW technician standards:**
-- **Primary source — technician categories & ratios** (still current): **Executive Yuan Gazette, Vol. 016, Issue 097** (25 May 2010) — "Table of Standards on the Types, Ratios, or Numbers of Technicians Required for Specific Construction Items of Specialized Construction Works in the Construction Industry" (營造業專業工程特定施工項目應置之技術士種類比率或人數標準表). Joint order of MOI/CLA (台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). ⚠️ **This 2010 table has not been superseded** — the technician categories and ratios remain authoritative as of 2026. Current version tracked on MOI GLRS: https://glrs.moi.gov.tw/LawContent.aspx?id=FL031043.
-- **Secondary source — financial thresholds (updated 2018)**: **Construction Industry Act Enforcement Rules** (營造業法施行細則), amended 22 August 2018 (MOI Order 台內營字第1070810856號). Raised several financial thresholds to account for CPC index inflation over 10 years — e.g., civil engineering threshold NT$6M → NT$7.2M. The 2010 table's monetary values must be indexed from 2010 to present before use; the enforcement rules amendment confirms this methodology.
+- **Single authoritative source — technician categories, statutory thresholds, and staffing ratios**: **Executive Yuan Gazette, Vol. 016, Issue 097** (25 May 2010) — "Table of Standards on the Types, Ratios, or Numbers of Technicians Required for Specific Construction Items of Specialized Construction Works in the Construction Industry" (營造業專業工程特定施工項目應置之技術士種類比率或人數標準表). Joint order of MOI/CLA (台內營中字 No. 0980812380 / 勞中一字 No. 0990100061). ⚠️ **This 2010 table has not been superseded** — the thresholds, categories, and ratios remain authoritative as of 2026. It defines for each DSW category: (a) which specific construction items qualify, (b) the financial threshold at which the DSW requirement triggers (e.g., foundation works: NT$35M+ at 2012+ rates), and (c) the type/ratio/number of technicians required. Includes 2010–2012 phase-in with progressively lower thresholds. Current version tracked on MOI GLRS: https://glrs.moi.gov.tw/LawContent.aspx?id=FL031043.
+- **Separate — company grading thresholds (not DSW triggers)**: **Construction Industry Act Enforcement Rules** (營造業法施行細則), amended 22 August 2018 (MOI Order 台內營字第1070810856號). Raised capital/qualification thresholds for construction company grading (e.g., Class-A civil engineering NT$6M → NT$7.2M). These govern which companies may bid on what size projects — they do NOT determine whether a specific work item triggers DSW qualification.
 
 **PCC guidance:**
 - Circular 1110100555 (22 Dec 2022) — four amendments including: price adjustment based on the **previous month's** index; uniform application across all contract line items; advance payments not deducted from the adjustment calculation
@@ -441,7 +443,7 @@ Highly specific sub-items such as "jet grouting material", "marine backhoe dredg
 
 4. **Only direct construction costs count.** Per Section 40.7, engineering fees, management, profit, insurance, and taxes are excluded from indexation. Apply the percentages to the direct-cost portion of each BOQ line — not the full unit price. See Section 4b for the full exemption list.
 
-5. **Check two things today**: (a) did the procuring agency waive the price adjustment clause in the Special Conditions? If yes, the automatic mechanism is gone. (b) are items containing proprietary equipment or specialised techniques listed in the DGBAS CPC index? Items not listed are non-adjustable under Section 40.6. (c) Separately: identify which items require certified/specialised personnel — these are DSW regardless of indexability. Keep DSW scope minimal.
+5. **Check two things today**: (a) are items containing proprietary equipment or specialised techniques listed in the DGBAS CPC index? Items not listed are non-adjustable under Section 40.6. (b) Separately: identify which items require certified/specialised personnel — these are DSW regardless of indexability. Keep DSW scope minimal.
 
 6. **Looking ahead**: the index continues to rise. July 2026 is expected to be comparable to or higher than June. Data is published monthly — keep tracking.
 
